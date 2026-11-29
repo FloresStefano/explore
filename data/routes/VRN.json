@@ -12,7 +12,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Barcellona El Prat",
    "city": "Barcellona",
    "country": "Spagna",
@@ -75,7 +75,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Bari",
    "city": "Bari",
    "country": "Italia",
@@ -96,7 +96,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Cagliari",
    "city": "Cagliari",
    "country": "Italia",
@@ -168,7 +168,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Catania",
    "city": "Catania",
    "country": "Italia",
@@ -223,7 +223,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-11-27",
+   "last_confirmed": "2026-11-29",
    "name": "Londra (Gatwick)",
    "city": "Londra",
    "country": "Regno Unito",
@@ -306,7 +306,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Olbia",
    "city": "Olbia",
    "country": "Italia",
@@ -342,7 +342,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Paris-Orly Airport",
    "city": "Paris (Orly, Val-de-Marne)",
    "country": "Francia",
@@ -434,7 +434,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Lamezia",
    "city": "Lamezia",
    "country": "Italia",
@@ -456,7 +456,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -477,7 +477,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-11-28",
+   "last_confirmed": "2026-11-29",
    "name": "Trapani-Marsala",
    "city": "Trapani",
    "country": "Italia",
@@ -503,5 +503,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }

@@ -1,31 +1,31 @@
 {
- "run_at": "2026-11-28T02:49:40+00:00",
- "generated": "2026-11-28",
- "offers": 4116,
+ "run_at": "2026-11-29T01:26:14+00:00",
+ "generated": "2026-11-29",
+ "offers": 4082,
  "destinations": 86,
- "countries": 31,
+ "countries": 30,
  "by_type": {
   "weekend+": {
-   "offers": 2824,
-   "min_price": 27.0,
+   "offers": 2794,
+   "min_price": 29.98,
    "cheapest": {
-    "from": "BGY",
+    "from": "VRN",
     "to": "Tirana",
     "country": "Albania",
-    "out": "2026-12-10",
-    "ret": "2026-12-12",
-    "nights": 2,
+    "out": "2027-01-17",
+    "ret": "2027-01-18",
+    "nights": 1,
     "type": "weekend+",
     "leave_days": 1,
-    "price": 27.0,
+    "price": 29.98,
     "airlines": [
-     "Wizz Air Malta"
+     "Ryanair"
     ],
-    "useful_hours": 23.0
+    "useful_hours": 10.9
    }
   },
   "ponte": {
-   "offers": 587,
+   "offers": 584,
    "min_price": 32.0,
    "cheapest": {
     "from": "BGY",
@@ -44,7 +44,7 @@
    }
   },
   "weekend": {
-   "offers": 705,
+   "offers": 704,
    "min_price": 33.98,
    "cheapest": {
     "from": "BGY",
@@ -67,19 +67,19 @@
   {
    "country": "Albania",
    "offers": 381,
-   "min_price": 27.0,
+   "min_price": 29.98,
    "cities": [
     "Tirana"
    ],
    "types": {
-    "weekend+": 273,
+    "weekend+": 271,
     "ponte": 61,
-    "weekend": 47
+    "weekend": 49
    }
   },
   {
    "country": "Italia",
-   "offers": 808,
+   "offers": 799,
    "min_price": 29.98,
    "cities": [
     "Trapani",
@@ -92,14 +92,14 @@
     "Crotone"
    ],
    "types": {
-    "weekend+": 568,
-    "weekend": 137,
-    "ponte": 103
+    "weekend+": 561,
+    "weekend": 134,
+    "ponte": 104
    }
   },
   {
    "country": "Polonia",
-   "offers": 360,
+   "offers": 354,
    "min_price": 29.98,
    "cities": [
     "Katowice",
@@ -111,7 +111,7 @@
     "Lodz"
    ],
    "types": {
-    "weekend+": 255,
+    "weekend+": 249,
     "weekend": 43,
     "ponte": 62
    }
@@ -131,14 +131,14 @@
   },
   {
    "country": "Malta",
-   "offers": 115,
+   "offers": 112,
    "min_price": 32.85,
    "cities": [
     "Malta"
    ],
    "types": {
-    "weekend+": 83,
-    "ponte": 17,
+    "weekend+": 81,
+    "ponte": 16,
     "weekend": 15
    }
   },
@@ -160,14 +160,14 @@
   },
   {
    "country": "Belgio",
-   "offers": 121,
+   "offers": 120,
    "min_price": 33.98,
    "cities": [
     "Charleroi"
    ],
    "types": {
     "weekend": 15,
-    "weekend+": 77,
+    "weekend+": 76,
     "ponte": 29
    }
   },
@@ -186,13 +186,13 @@
   },
   {
    "country": "Ungheria",
-   "offers": 122,
+   "offers": 119,
    "min_price": 34.68,
    "cities": [
     "Budapest"
    ],
    "types": {
-    "weekend+": 71,
+    "weekend+": 68,
     "ponte": 20,
     "weekend": 31
    }
@@ -207,7 +207,8 @@
     "Bristol",
     "Liverpool",
     "Londra",
-    "Edimburgo"
+    "Edimburgo",
+    "Newcastle"
    ],
    "types": {
     "weekend+": 148,
@@ -217,81 +218,6 @@
   }
  ],
  "cheapest": [
-  {
-   "from": "BGY",
-   "to": "Tirana",
-   "country": "Albania",
-   "out": "2026-12-10",
-   "ret": "2026-12-12",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 27.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "useful_hours": 23.0
-  },
-  {
-   "from": "BGY",
-   "to": "Tirana",
-   "country": "Albania",
-   "out": "2026-12-10",
-   "ret": "2026-12-12",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 27.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "useful_hours": 14.5
-  },
-  {
-   "from": "BGY",
-   "to": "Tirana",
-   "country": "Albania",
-   "out": "2026-12-11",
-   "ret": "2026-12-12",
-   "nights": 1,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 27.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "useful_hours": 15.2
-  },
-  {
-   "from": "BGY",
-   "to": "Tirana",
-   "country": "Albania",
-   "out": "2026-12-12",
-   "ret": "2026-12-14",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 28.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "useful_hours": 23.0
-  },
-  {
-   "from": "BGY",
-   "to": "Tirana",
-   "country": "Albania",
-   "out": "2026-12-12",
-   "ret": "2026-12-14",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 28.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "useful_hours": 20.8
-  },
   {
    "from": "VRN",
    "to": "Tirana",
@@ -396,6 +322,81 @@
     "Ryanair"
    ],
    "useful_hours": 22.1
+  },
+  {
+   "from": "BGY",
+   "to": "Zagreb",
+   "country": "Croazia",
+   "out": "2027-01-22",
+   "ret": "2027-01-24",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 31.98,
+   "airlines": [
+    "Ryanair"
+   ],
+   "useful_hours": 25.7
+  },
+  {
+   "from": "BGY",
+   "to": "Tirana",
+   "country": "Albania",
+   "out": "2027-01-14",
+   "ret": "2027-01-16",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 32.0,
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "useful_hours": 23.0
+  },
+  {
+   "from": "BGY",
+   "to": "Tirana",
+   "country": "Albania",
+   "out": "2027-01-14",
+   "ret": "2027-01-16",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 32.0,
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "useful_hours": 14.5
+  },
+  {
+   "from": "BGY",
+   "to": "Tirana",
+   "country": "Albania",
+   "out": "2027-01-28",
+   "ret": "2027-01-30",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 32.0,
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "useful_hours": 23.0
+  },
+  {
+   "from": "BGY",
+   "to": "Tirana",
+   "country": "Albania",
+   "out": "2027-01-28",
+   "ret": "2027-01-30",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 32.0,
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "useful_hours": 14.5
   }
  ],
  "best_value": [
@@ -443,21 +444,6 @@
     "Wizz Air Malta"
    ],
    "useful_hours": 34.8
-  },
-  {
-   "from": "BGY",
-   "to": "Pescara",
-   "country": "Italia",
-   "out": "2026-12-18",
-   "ret": "2026-12-20",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 30.85,
-   "airlines": [
-    "Ryanair"
-   ],
-   "useful_hours": 33.4
   },
   {
    "from": "BGY",
@@ -536,6 +522,21 @@
   },
   {
    "from": "BGY",
+   "to": "Pescara",
+   "country": "Italia",
+   "out": "2026-12-18",
+   "ret": "2026-12-20",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 33.24,
+   "airlines": [
+    "Ryanair"
+   ],
+   "useful_hours": 33.4
+  },
+  {
+   "from": "BGY",
    "to": "Crotone",
    "country": "Italia",
    "out": "2027-01-15",
@@ -551,19 +552,19 @@
   }
  ],
  "airlines": {
-  "Ryanair": 3630,
-  "Wizz Air Malta": 339,
-  "Volotea": 75,
-  "Wizz Air": 54,
-  "easyJet": 12,
+  "Ryanair": 3601,
+  "Wizz Air Malta": 338,
+  "Volotea": 72,
+  "Wizz Air": 52,
+  "easyJet": 13,
   "Aeroitalia": 11,
   "HiSky Europe": 4,
   "AJet": 4
  },
  "sources": {
   "ryanair": {
-   "calls": 70,
-   "ok": 70,
+   "calls": 13,
+   "ok": 13,
    "errors": 0
   },
   "skiplagged": {},
