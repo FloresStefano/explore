@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "offers": [
   {
    "origin": "TSF",
@@ -1355,55 +1355,6 @@
   },
   {
    "origin": "TSF",
-   "destination": "WRO",
-   "out_date": "2027-01-08",
-   "ret_date": "2027-01-10",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-01-08"
-   ],
-   "outbound": {
-    "from": "TSF",
-    "to": "WRO",
-    "flight": "FR1840",
-    "airline": "Ryanair",
-    "departure": "2027-01-08T09:40+01:00",
-    "arrival": "2027-01-08T11:15+01:00"
-   },
-   "inbound": {
-    "from": "WRO",
-    "to": "TSF",
-    "flight": "FR1841",
-    "airline": "Ryanair",
-    "departure": "2027-01-10T09:00+01:00",
-    "arrival": "2027-01-10T10:35+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 29.98,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 23.8,
-   "price_per_hour": 1.26,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-24",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=WRO",
-   "city": "Breslavia",
-   "country": "Polonia",
-   "country_code": "pl",
-   "kpi": {
-    "km": 698,
-    "eur_km": 0.043,
-    "eur_h": 1.26,
-    "life": 69
-   }
-  },
-  {
-   "origin": "TSF",
    "destination": "CRL",
    "out_date": "2027-01-22",
    "ret_date": "2027-01-24",
@@ -1449,6 +1400,55 @@
     "eur_km": 0.055,
     "eur_h": 1.26,
     "life": 75
+   }
+  },
+  {
+   "origin": "TSF",
+   "destination": "WRO",
+   "out_date": "2027-01-08",
+   "ret_date": "2027-01-10",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-01-08"
+   ],
+   "outbound": {
+    "from": "TSF",
+    "to": "WRO",
+    "flight": "FR1840",
+    "airline": "Ryanair",
+    "departure": "2027-01-08T09:40+01:00",
+    "arrival": "2027-01-08T11:15+01:00"
+   },
+   "inbound": {
+    "from": "WRO",
+    "to": "TSF",
+    "flight": "FR1841",
+    "airline": "Ryanair",
+    "departure": "2027-01-10T09:00+01:00",
+    "arrival": "2027-01-10T10:35+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 29.98,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 23.8,
+   "price_per_hour": 1.26,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-11-24",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-10&isReturn=true&originIata=TSF&destinationIata=WRO",
+   "city": "Breslavia",
+   "country": "Polonia",
+   "country_code": "pl",
+   "kpi": {
+    "km": 698,
+    "eur_km": 0.043,
+    "eur_h": 1.26,
+    "life": 69
    }
   },
   {
@@ -1600,60 +1600,6 @@
   },
   {
    "origin": "BGY",
-   "destination": "MAN",
-   "out_date": "2027-03-25",
-   "ret_date": "2027-03-28",
-   "nights": 3,
-   "type": "ponte",
-   "leave_days": 2,
-   "leave_dates": [
-    "2027-03-25",
-    "2027-03-26"
-   ],
-   "holidays": [
-    "Vacanze di Pasqua (scuole)"
-   ],
-   "needs_parent_leave": true,
-   "outbound": {
-    "from": "BGY",
-    "to": "MAN",
-    "flight": "FR3217",
-    "airline": "Ryanair",
-    "departure": "2027-03-25T08:00+01:00",
-    "arrival": "2027-03-25T09:15+00:00"
-   },
-   "inbound": {
-    "from": "MAN",
-    "to": "BGY",
-    "flight": "FR3216",
-    "airline": "Ryanair",
-    "departure": "2027-03-28T19:50+01:00",
-    "arrival": "2027-03-28T23:00+02:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 66.76,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 49.6,
-   "price_per_hour": 1.35,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-25",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-25&dateIn=2027-03-28&isReturn=true&originIata=BGY&destinationIata=MAN",
-   "city": "Manchester",
-   "country": "Regno Unito",
-   "country_code": "gb",
-   "kpi": {
-    "km": 1212,
-    "eur_km": 0.055,
-    "eur_h": 1.35,
-    "life": 75
-   }
-  },
-  {
-   "origin": "BGY",
    "destination": "POZ",
    "out_date": "2027-03-27",
    "ret_date": "2027-03-30",
@@ -1704,6 +1650,60 @@
     "eur_km": 0.067,
     "eur_h": 1.35,
     "life": 73
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "MAN",
+   "out_date": "2027-03-25",
+   "ret_date": "2027-03-28",
+   "nights": 3,
+   "type": "ponte",
+   "leave_days": 2,
+   "leave_dates": [
+    "2027-03-25",
+    "2027-03-26"
+   ],
+   "holidays": [
+    "Vacanze di Pasqua (scuole)"
+   ],
+   "needs_parent_leave": true,
+   "outbound": {
+    "from": "BGY",
+    "to": "MAN",
+    "flight": "FR3217",
+    "airline": "Ryanair",
+    "departure": "2027-03-25T08:00+01:00",
+    "arrival": "2027-03-25T09:15+00:00"
+   },
+   "inbound": {
+    "from": "MAN",
+    "to": "BGY",
+    "flight": "FR3216",
+    "airline": "Ryanair",
+    "departure": "2027-03-28T19:50+01:00",
+    "arrival": "2027-03-28T23:00+02:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 66.76,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 49.6,
+   "price_per_hour": 1.35,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-11-25",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-25&dateIn=2027-03-28&isReturn=true&originIata=BGY&destinationIata=MAN",
+   "city": "Manchester",
+   "country": "Regno Unito",
+   "country_code": "gb",
+   "kpi": {
+    "km": 1212,
+    "eur_km": 0.055,
+    "eur_h": 1.35,
+    "life": 75
    }
   },
   {

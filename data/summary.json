@@ -1,12 +1,12 @@
 {
- "run_at": "2026-11-29T01:26:14+00:00",
- "generated": "2026-11-29",
- "offers": 4082,
+ "run_at": "2026-11-30T02:03:42+00:00",
+ "generated": "2026-11-30",
+ "offers": 4069,
  "destinations": 86,
  "countries": 30,
  "by_type": {
   "weekend+": {
-   "offers": 2794,
+   "offers": 2790,
    "min_price": 29.98,
    "cheapest": {
     "from": "VRN",
@@ -25,7 +25,7 @@
    }
   },
   "ponte": {
-   "offers": 584,
+   "offers": 576,
    "min_price": 32.0,
    "cheapest": {
     "from": "BGY",
@@ -44,7 +44,7 @@
    }
   },
   "weekend": {
-   "offers": 704,
+   "offers": 703,
    "min_price": 33.98,
    "cheapest": {
     "from": "BGY",
@@ -66,7 +66,7 @@
  "top_countries": [
   {
    "country": "Albania",
-   "offers": 381,
+   "offers": 380,
    "min_price": 29.98,
    "cities": [
     "Tirana"
@@ -74,36 +74,36 @@
    "types": {
     "weekend+": 271,
     "ponte": 61,
-    "weekend": 49
+    "weekend": 48
    }
   },
   {
    "country": "Italia",
-   "offers": 799,
+   "offers": 795,
    "min_price": 29.98,
    "cities": [
     "Trapani",
     "Pescara",
-    "Lamezia",
     "Cagliari",
+    "Lamezia",
     "Olbia",
     "Palermo",
     "Napoli",
     "Crotone"
    ],
    "types": {
-    "weekend+": 561,
+    "weekend+": 558,
     "weekend": 134,
-    "ponte": 104
+    "ponte": 103
    }
   },
   {
    "country": "Polonia",
-   "offers": 354,
+   "offers": 353,
    "min_price": 29.98,
    "cities": [
-    "Katowice",
     "Breslavia",
+    "Katowice",
     "Varsavia",
     "Danzica",
     "Poznań",
@@ -112,8 +112,8 @@
    ],
    "types": {
     "weekend+": 249,
-    "weekend": 43,
-    "ponte": 62
+    "weekend": 44,
+    "ponte": 60
    }
   },
   {
@@ -131,13 +131,13 @@
   },
   {
    "country": "Malta",
-   "offers": 112,
+   "offers": 111,
    "min_price": 32.85,
    "cities": [
     "Malta"
    ],
    "types": {
-    "weekend+": 81,
+    "weekend+": 80,
     "ponte": 16,
     "weekend": 15
    }
@@ -153,33 +153,33 @@
     "Paris (Orly, Val-de-Marne)"
    ],
    "types": {
-    "weekend+": 130,
+    "weekend+": 131,
     "weekend": 19,
-    "ponte": 30
+    "ponte": 29
    }
   },
   {
    "country": "Belgio",
-   "offers": 120,
+   "offers": 121,
    "min_price": 33.98,
    "cities": [
     "Charleroi"
    ],
    "types": {
     "weekend": 15,
-    "weekend+": 76,
+    "weekend+": 77,
     "ponte": 29
    }
   },
   {
    "country": "Austria",
-   "offers": 78,
+   "offers": 80,
    "min_price": 33.98,
    "cities": [
     "Vienna"
    ],
    "types": {
-    "weekend+": 40,
+    "weekend+": 42,
     "ponte": 16,
     "weekend": 22
    }
@@ -199,7 +199,7 @@
   },
   {
    "country": "Regno Unito",
-   "offers": 216,
+   "offers": 213,
    "min_price": 34.98,
    "cities": [
     "Birmingham",
@@ -211,7 +211,7 @@
     "Newcastle"
    ],
    "types": {
-    "weekend+": 148,
+    "weekend+": 145,
     "ponte": 40,
     "weekend": 28
    }
@@ -247,21 +247,6 @@
     "Ryanair"
    ],
    "useful_hours": 22.1
-  },
-  {
-   "from": "BGY",
-   "to": "Katowice",
-   "country": "Polonia",
-   "out": "2026-12-13",
-   "ret": "2026-12-14",
-   "nights": 1,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 29.98,
-   "airlines": [
-    "Ryanair"
-   ],
-   "useful_hours": 8.2
   },
   {
    "from": "TSF",
@@ -322,6 +307,21 @@
     "Ryanair"
    ],
    "useful_hours": 22.1
+  },
+  {
+   "from": "BGY",
+   "to": "Katowice",
+   "country": "Polonia",
+   "out": "2026-12-13",
+   "ret": "2026-12-14",
+   "nights": 1,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 31.31,
+   "airlines": [
+    "Ryanair"
+   ],
+   "useful_hours": 8.2
   },
   {
    "from": "BGY",
@@ -552,26 +552,26 @@
   }
  ],
  "airlines": {
-  "Ryanair": 3601,
-  "Wizz Air Malta": 338,
-  "Volotea": 72,
-  "Wizz Air": 52,
+  "Ryanair": 3588,
+  "Wizz Air Malta": 340,
+  "Volotea": 73,
+  "Wizz Air": 53,
   "easyJet": 13,
   "Aeroitalia": 11,
   "HiSky Europe": 4,
-  "AJet": 4
+  "Norwegian Air Sweden": 4
  },
  "sources": {
   "ryanair": {
-   "calls": 13,
-   "ok": 13,
+   "calls": 45,
+   "ok": 45,
    "errors": 0
   },
   "skiplagged": {},
   "skiplagged_route": {},
   "kiwi": {
-   "calls": 150,
-   "ok": 150,
+   "calls": 31,
+   "ok": 31,
    "errors": 0
   }
  }
