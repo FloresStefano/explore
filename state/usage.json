@@ -86,5 +86,11 @@
   "skiplagged": 0,
   "skiplagged_route": 0,
   "kiwi": 31
+ },
+ "2026-12-01": {
+  "ryanair": 128,
+  "skiplagged": 0,
+  "skiplagged_route": 0,
+  "kiwi": 131
  }
 }
