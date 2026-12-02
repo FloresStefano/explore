@@ -36,3 +36,5 @@ observed,out,ret,nights,window,price,source,selected
 2026-12-01,2026-12-26,2026-12-28,2,ponte,150.91,ryanair,0
 2026-12-01,2027-01-02,2027-01-04,2,ponte,214.37,ryanair,0
 2026-12-01,2027-01-09,2027-01-11,2,weekend+,96.98,ryanair,1
+2026-12-02,2027-01-16,2027-01-18,2,weekend+,84.98,ryanair,1
+2026-12-02,2027-01-23,2027-01-25,2,weekend+,68.64,ryanair,1

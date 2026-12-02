@@ -28,7 +28,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Malaga",
    "city": "Malaga",
    "country": "Spagna",
@@ -49,7 +49,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Alicante",
    "city": "Alicante",
    "country": "Spagna",
@@ -70,7 +70,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Berlino Brandeburgo",
    "city": "Berlino",
    "country": "Germania",
@@ -106,7 +106,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Budapest",
    "city": "Budapest",
    "country": "Ungheria",
@@ -127,7 +127,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Parigi (Beauvais)",
    "city": "Parigi",
    "country": "Francia",
@@ -195,7 +195,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Bruxelles (Charleroi)",
    "city": "Charleroi",
    "country": "Belgio",
@@ -214,7 +214,7 @@
     "2027-01"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Eindhoven",
    "city": "Eindhoven",
    "country": "Olanda",
@@ -378,7 +378,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Malta",
    "city": "Malta",
    "country": "Malta",
@@ -441,7 +441,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Bucharest (Otopeni)",
    "city": "Bucarest",
    "country": "Romania",
@@ -462,7 +462,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Palma",
    "city": "Palma",
    "country": "Spagna",
@@ -498,7 +498,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Praga",
    "city": "Praga",
    "country": "Repubblica Ceca",
@@ -519,7 +519,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Marrakech",
    "city": "Marrakesh",
    "country": "Marocco",
@@ -615,7 +615,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Siviglia",
    "city": "Siviglia",
    "country": "Spagna",
@@ -635,7 +635,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Tenerife (Sud)",
    "city": "Tenerife",
    "country": "Spagna",
@@ -654,10 +654,11 @@
     "2026-12",
     "2027-01",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -678,7 +679,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Tolosa",
    "city": "Tolosa",
    "country": "Francia",
@@ -699,7 +700,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Vienna",
    "city": "Vienna",
    "country": "Austria",
@@ -720,7 +721,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Valencia",
    "city": "Valencia",
    "country": "Spagna",
@@ -740,7 +741,7 @@
     "2027-02"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Vilnius",
    "city": "Vilnius",
    "country": "Lituania",
@@ -761,7 +762,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Varsavia (Modlin)",
    "city": "Varsavia",
    "country": "Polonia",
@@ -782,7 +783,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "name": "Breslavia",
    "city": "Breslavia",
    "country": "Polonia",
@@ -793,5 +794,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
