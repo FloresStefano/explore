@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-02T16:16:45+00:00",
- "generated": "2026-12-02",
- "offers": 4188,
+ "run_at": "2026-12-03T20:36:37+00:00",
+ "generated": "2026-12-03",
+ "offers": 4182,
  "destinations": 86,
  "countries": 30,
  "by_type": {
   "weekend+": {
-   "offers": 2868,
+   "offers": 2885,
    "min_price": 29.98,
    "cheapest": {
     "from": "VRN",
@@ -25,7 +25,7 @@
    }
   },
   "weekend": {
-   "offers": 704,
+   "offers": 696,
    "min_price": 30.98,
    "cheapest": {
     "from": "TSF",
@@ -44,7 +44,7 @@
    }
   },
   "ponte": {
-   "offers": 616,
+   "offers": 601,
    "min_price": 32.0,
    "cheapest": {
     "from": "BGY",
@@ -65,73 +65,73 @@
  },
  "top_countries": [
   {
-   "country": "Albania",
-   "offers": 413,
-   "min_price": 29.98,
-   "cities": [
-    "Tirana"
-   ],
-   "types": {
-    "weekend+": 294,
-    "weekend": 53,
-    "ponte": 66
-   }
-  },
-  {
    "country": "Italia",
-   "offers": 824,
+   "offers": 830,
    "min_price": 29.98,
    "cities": [
     "Trapani",
     "Cagliari",
     "Lamezia",
-    "Catania",
     "Palermo",
+    "Catania",
     "Olbia",
     "Napoli",
     "Pescara"
    ],
    "types": {
-    "weekend+": 561,
-    "weekend": 143,
-    "ponte": 120
+    "weekend+": 574,
+    "weekend": 138,
+    "ponte": 118
+   }
+  },
+  {
+   "country": "Albania",
+   "offers": 416,
+   "min_price": 29.98,
+   "cities": [
+    "Tirana"
+   ],
+   "types": {
+    "weekend+": 288,
+    "weekend": 59,
+    "ponte": 69
    }
   },
   {
    "country": "Malta",
-   "offers": 115,
+   "offers": 116,
    "min_price": 29.98,
    "cities": [
     "Malta"
    ],
    "types": {
-    "weekend+": 82,
-    "ponte": 18,
-    "weekend": 15
+    "weekend+": 86,
+    "ponte": 14,
+    "weekend": 16
    }
   },
   {
    "country": "Polonia",
-   "offers": 362,
+   "offers": 372,
    "min_price": 30.11,
    "cities": [
     "Breslavia",
     "Danzica",
-    "Katowice",
     "Varsavia",
+    "Katowice",
     "Poznań",
     "Cracovia",
     "Lodz"
    ],
    "types": {
-    "weekend+": 261,
-    "weekend": 44,
-    "ponte": 57
+    "weekend+": 268,
+    "ponte": 57,
+    "weekend": 47
    }
   },
   {
    "country": "Francia",
-   "offers": 181,
+   "offers": 180,
    "min_price": 30.98,
    "cities": [
     "Marsiglia",
@@ -140,40 +140,40 @@
     "Paris (Orly, Val-de-Marne)"
    ],
    "types": {
-    "weekend+": 132,
+    "weekend+": 131,
     "weekend": 20,
     "ponte": 29
    }
   },
   {
    "country": "Croazia",
-   "offers": 64,
+   "offers": 62,
    "min_price": 30.98,
    "cities": [
     "Zagreb"
    ],
    "types": {
-    "weekend+": 50,
+    "weekend+": 48,
     "ponte": 13,
     "weekend": 1
    }
   },
   {
    "country": "Belgio",
-   "offers": 122,
+   "offers": 114,
    "min_price": 31.98,
    "cities": [
     "Charleroi"
    ],
    "types": {
-    "weekend": 12,
-    "weekend+": 80,
-    "ponte": 30
+    "weekend": 9,
+    "weekend+": 77,
+    "ponte": 28
    }
   },
   {
    "country": "Spagna",
-   "offers": 417,
+   "offers": 426,
    "min_price": 32.98,
    "cities": [
     "Palma",
@@ -181,45 +181,44 @@
     "Alicante",
     "Valencia",
     "Barcellona",
+    "Saragozza",
     "Malaga",
-    "Siviglia",
-    "Saragozza"
+    "Siviglia"
    ],
    "types": {
+    "weekend+": 299,
     "ponte": 40,
-    "weekend": 87,
-    "weekend+": 290
+    "weekend": 87
+   }
+  },
+  {
+   "country": "Romania",
+   "offers": 354,
+   "min_price": 33.98,
+   "cities": [
+    "Bucarest",
+    "Craiova",
+    "Cluj",
+    "IASI",
+    "Suceava"
+   ],
+   "types": {
+    "weekend": 62,
+    "weekend+": 249,
+    "ponte": 43
    }
   },
   {
    "country": "Austria",
-   "offers": 85,
+   "offers": 86,
    "min_price": 33.98,
    "cities": [
     "Vienna"
    ],
    "types": {
     "weekend+": 45,
-    "ponte": 18,
-    "weekend": 22
-   }
-  },
-  {
-   "country": "Regno Unito",
-   "offers": 218,
-   "min_price": 34.98,
-   "cities": [
-    "Manchester",
-    "Liverpool",
-    "Birmingham",
-    "Londra",
-    "Bristol",
-    "Edimburgo"
-   ],
-   "types": {
-    "weekend+": 151,
-    "ponte": 42,
-    "weekend": 25
+    "ponte": 20,
+    "weekend": 21
    }
   }
  ],
@@ -330,6 +329,21 @@
    "useful_hours": 22.2
   },
   {
+   "from": "BGY",
+   "to": "Palermo",
+   "country": "Italia",
+   "out": "2027-01-29",
+   "ret": "2027-01-30",
+   "nights": 1,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 30.0,
+   "airlines": [
+    "Ryanair"
+   ],
+   "useful_hours": 17.3
+  },
+  {
    "from": "TSF",
    "to": "Breslavia",
    "country": "Polonia",
@@ -343,21 +357,6 @@
     "Ryanair"
    ],
    "useful_hours": 23.8
-  },
-  {
-   "from": "VRN",
-   "to": "Trapani",
-   "country": "Italia",
-   "out": "2027-01-29",
-   "ret": "2027-01-31",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 30.79,
-   "airlines": [
-    "Ryanair"
-   ],
-   "useful_hours": 22.1
   },
   {
    "from": "BGY",
@@ -438,6 +437,21 @@
   },
   {
    "from": "BGY",
+   "to": "Cagliari",
+   "country": "Italia",
+   "out": "2027-01-23",
+   "ret": "2027-01-25",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "price": 34.99,
+   "airlines": [
+    "Ryanair"
+   ],
+   "useful_hours": 38.0
+  },
+  {
+   "from": "BGY",
    "to": "Tirana",
    "country": "Albania",
    "out": "2027-02-06",
@@ -453,18 +467,18 @@
   },
   {
    "from": "BGY",
-   "to": "Cagliari",
+   "to": "Olbia",
    "country": "Italia",
-   "out": "2027-01-23",
-   "ret": "2027-01-25",
+   "out": "2027-01-29",
+   "ret": "2027-01-31",
    "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
-   "price": 34.99,
+   "price": 34.0,
    "airlines": [
     "Ryanair"
    ],
-   "useful_hours": 38.0
+   "useful_hours": 35.7
   },
   {
    "from": "BGY",
@@ -483,18 +497,18 @@
   },
   {
    "from": "BGY",
-   "to": "Olbia",
-   "country": "Italia",
-   "out": "2027-01-29",
-   "ret": "2027-01-31",
+   "to": "Cluj",
+   "country": "Romania",
+   "out": "2027-02-05",
+   "ret": "2027-02-07",
    "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
-   "price": 34.0,
+   "price": 37.08,
    "airlines": [
     "Ryanair"
    ],
-   "useful_hours": 35.7
+   "useful_hours": 38.0
   },
   {
    "from": "VRN",
@@ -540,44 +554,29 @@
     "Ryanair"
    ],
    "useful_hours": 30.1
-  },
-  {
-   "from": "BGY",
-   "to": "Trapani",
-   "country": "Italia",
-   "out": "2027-01-29",
-   "ret": "2027-02-01",
-   "nights": 3,
-   "type": "weekend+",
-   "leave_days": 1,
-   "price": 37.93,
-   "airlines": [
-    "Ryanair"
-   ],
-   "useful_hours": 36.6
   }
  ],
  "airlines": {
-  "Ryanair": 3659,
-  "Wizz Air Malta": 373,
-  "Volotea": 85,
-  "Wizz Air": 55,
+  "Ryanair": 3666,
+  "Wizz Air Malta": 361,
+  "Volotea": 86,
+  "Wizz Air": 57,
   "easyJet": 13,
   "Aeroitalia": 11,
-  "Norwegian Air Sweden": 5,
-  "HiSky Europe": 4
+  "HiSky Europe": 4,
+  "Royal Air Maroc": 2
  },
  "sources": {
   "ryanair": {
-   "calls": 98,
-   "ok": 98,
+   "calls": 158,
+   "ok": 158,
    "errors": 0
   },
   "skiplagged": {},
   "skiplagged_route": {},
   "kiwi": {
-   "calls": 150,
-   "ok": 150,
+   "calls": 96,
+   "ok": 96,
    "errors": 0
   }
  }

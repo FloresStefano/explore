@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "offers": [
   {
    "origin": "TSF",
@@ -106,6 +106,55 @@
   },
   {
    "origin": "BGY",
+   "destination": "CAG",
+   "out_date": "2027-01-23",
+   "ret_date": "2027-01-25",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-01-25"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "CAG",
+    "flight": "FR3200",
+    "airline": "Ryanair",
+    "departure": "2027-01-23T06:05+01:00",
+    "arrival": "2027-01-23T07:35+01:00"
+   },
+   "inbound": {
+    "from": "CAG",
+    "to": "BGY",
+    "flight": "FR3892",
+    "airline": "Ryanair",
+    "departure": "2027-01-25T20:35+01:00",
+    "arrival": "2027-01-25T22:05+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 34.99,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 38.0,
+   "price_per_hour": 0.92,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-02",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-25&isReturn=true&originIata=BGY&destinationIata=CAG",
+   "city": "Cagliari",
+   "country": "Italia",
+   "country_code": "it",
+   "kpi": {
+    "km": 716,
+    "eur_km": 0.049,
+    "eur_h": 0.92,
+    "life": 77
+   }
+  },
+  {
+   "origin": "BGY",
    "destination": "TIA",
    "out_date": "2027-02-06",
    "ret_date": "2027-02-09",
@@ -160,51 +209,51 @@
   },
   {
    "origin": "BGY",
-   "destination": "CAG",
-   "out_date": "2027-01-23",
-   "ret_date": "2027-01-25",
+   "destination": "OLB",
+   "out_date": "2027-01-29",
+   "ret_date": "2027-01-31",
    "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-01-25"
+    "2027-01-29"
    ],
    "outbound": {
     "from": "BGY",
-    "to": "CAG",
-    "flight": "FR3200",
+    "to": "OLB",
+    "flight": "FR6501",
     "airline": "Ryanair",
-    "departure": "2027-01-23T06:05+01:00",
-    "arrival": "2027-01-23T07:35+01:00"
+    "departure": "2027-01-29T05:55+01:00",
+    "arrival": "2027-01-29T07:10+01:00"
    },
    "inbound": {
-    "from": "CAG",
+    "from": "OLB",
     "to": "BGY",
-    "flight": "FR3892",
+    "flight": "FR6502",
     "airline": "Ryanair",
-    "departure": "2027-01-25T20:35+01:00",
-    "arrival": "2027-01-25T22:05+01:00"
+    "departure": "2027-01-31T17:50+01:00",
+    "arrival": "2027-01-31T19:05+01:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 34.99,
+   "price": 34.0,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 38.0,
-   "price_per_hour": 0.92,
+   "useful_hours": 35.7,
+   "price_per_hour": 0.95,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-12-02",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-25&isReturn=true&originIata=BGY&destinationIata=CAG",
-   "city": "Cagliari",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isReturn=true&originIata=BGY&destinationIata=OLB",
+   "city": "Olbia",
    "country": "Italia",
    "country_code": "it",
    "kpi": {
-    "km": 716,
-    "eur_km": 0.049,
-    "eur_h": 0.92,
-    "life": 77
+    "km": 531,
+    "eur_km": 0.064,
+    "eur_h": 0.95,
+    "life": 76
    }
   },
   {
@@ -258,51 +307,51 @@
   },
   {
    "origin": "BGY",
-   "destination": "OLB",
-   "out_date": "2027-01-29",
-   "ret_date": "2027-01-31",
+   "destination": "CLJ",
+   "out_date": "2027-02-05",
+   "ret_date": "2027-02-07",
    "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-01-29"
+    "2027-02-05"
    ],
    "outbound": {
     "from": "BGY",
-    "to": "OLB",
-    "flight": "FR6501",
+    "to": "CLJ",
+    "flight": "FR2682",
     "airline": "Ryanair",
-    "departure": "2027-01-29T05:55+01:00",
-    "arrival": "2027-01-29T07:10+01:00"
+    "departure": "2027-02-05T07:00+01:00",
+    "arrival": "2027-02-05T09:55+02:00"
    },
    "inbound": {
-    "from": "OLB",
+    "from": "CLJ",
     "to": "BGY",
-    "flight": "FR6502",
+    "flight": "FR844",
     "airline": "Ryanair",
-    "departure": "2027-01-31T17:50+01:00",
-    "arrival": "2027-01-31T19:05+01:00"
+    "departure": "2027-02-07T22:55+02:00",
+    "arrival": "2027-02-07T23:55+01:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 34.0,
+   "price": 37.08,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 35.7,
-   "price_per_hour": 0.95,
+   "useful_hours": 38.0,
+   "price_per_hour": 0.98,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isReturn=true&originIata=BGY&destinationIata=OLB",
-   "city": "Olbia",
-   "country": "Italia",
-   "country_code": "it",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-05&dateIn=2027-02-07&isReturn=true&originIata=BGY&destinationIata=CLJ",
+   "city": "Cluj",
+   "country": "Romania",
+   "country_code": "ro",
    "kpi": {
-    "km": 531,
-    "eur_km": 0.064,
-    "eur_h": 0.95,
-    "life": 76
+    "km": 1081,
+    "eur_km": 0.034,
+    "eur_h": 0.98,
+    "life": 77
    }
   },
   {
@@ -453,50 +502,50 @@
    }
   },
   {
-   "origin": "BGY",
-   "destination": "TPS",
-   "out_date": "2027-01-29",
-   "ret_date": "2027-02-01",
+   "origin": "VRN",
+   "destination": "TIA",
+   "out_date": "2027-02-19",
+   "ret_date": "2027-02-22",
    "nights": 3,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-02-01"
+    "2027-02-22"
    ],
    "outbound": {
-    "from": "BGY",
-    "to": "TPS",
-    "flight": "FR4698",
+    "from": "VRN",
+    "to": "TIA",
+    "flight": "FR8133",
     "airline": "Ryanair",
-    "departure": "2027-01-29T20:50+01:00",
-    "arrival": "2027-01-29T22:30+01:00"
+    "departure": "2027-02-19T22:05+01:00",
+    "arrival": "2027-02-19T23:40+01:00"
    },
    "inbound": {
-    "from": "TPS",
-    "to": "BGY",
-    "flight": "FR4699",
+    "from": "TIA",
+    "to": "VRN",
+    "flight": "FR5644",
     "airline": "Ryanair",
-    "departure": "2027-02-01T18:35+01:00",
-    "arrival": "2027-02-01T20:10+01:00"
+    "departure": "2027-02-22T20:30+01:00",
+    "arrival": "2027-02-22T22:15+01:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 37.93,
+   "price": 39.98,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 36.6,
+   "useful_hours": 38.5,
    "price_per_hour": 1.04,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-01&isReturn=true&originIata=BGY&destinationIata=TPS",
-   "city": "Trapani",
-   "country": "Italia",
-   "country_code": "it",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-19&dateIn=2027-02-22&isReturn=true&originIata=VRN&destinationIata=TIA",
+   "city": "Tirana",
+   "country": "Albania",
+   "country_code": "al",
    "kpi": {
-    "km": 893,
-    "eur_km": 0.042,
+    "km": 839,
+    "eur_km": 0.048,
     "eur_h": 1.04,
     "life": 69
    }
@@ -552,100 +601,51 @@
   },
   {
    "origin": "BGY",
-   "destination": "CLJ",
-   "out_date": "2027-02-12",
-   "ret_date": "2027-02-14",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-02-12"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "CLJ",
-    "flight": "FR2682",
-    "airline": "Ryanair",
-    "departure": "2027-02-12T07:00+01:00",
-    "arrival": "2027-02-12T09:55+02:00"
-   },
-   "inbound": {
-    "from": "CLJ",
-    "to": "BGY",
-    "flight": "FR844",
-    "airline": "Ryanair",
-    "departure": "2027-02-14T22:55+02:00",
-    "arrival": "2027-02-14T23:55+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 40.6,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 38.0,
-   "price_per_hour": 1.07,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-12&dateIn=2027-02-14&isReturn=true&originIata=BGY&destinationIata=CLJ",
-   "city": "Cluj",
-   "country": "Romania",
-   "country_code": "ro",
-   "kpi": {
-    "km": 1081,
-    "eur_km": 0.038,
-    "eur_h": 1.07,
-    "life": 77
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "PSR",
-   "out_date": "2027-03-26",
-   "ret_date": "2027-03-29",
+   "destination": "TPS",
+   "out_date": "2027-01-22",
+   "ret_date": "2027-01-25",
    "nights": 3,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-03-26"
+    "2027-01-25"
    ],
    "outbound": {
     "from": "BGY",
-    "to": "PSR",
-    "flight": "FR2322",
+    "to": "TPS",
+    "flight": "FR4698",
     "airline": "Ryanair",
-    "departure": "2027-03-26T07:50+01:00",
-    "arrival": "2027-03-26T09:00+01:00"
+    "departure": "2027-01-22T20:50+01:00",
+    "arrival": "2027-01-22T22:30+01:00"
    },
    "inbound": {
-    "from": "PSR",
+    "from": "TPS",
     "to": "BGY",
-    "flight": "FR2294",
+    "flight": "FR4699",
     "airline": "Ryanair",
-    "departure": "2027-03-29T11:10+02:00",
-    "arrival": "2027-03-29T12:20+02:00"
+    "departure": "2027-01-25T18:35+01:00",
+    "arrival": "2027-01-25T20:10+01:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 43.98,
+   "price": 39.17,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 41.2,
+   "useful_hours": 36.6,
    "price_per_hour": 1.07,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-26&dateIn=2027-03-29&isReturn=true&originIata=BGY&destinationIata=PSR",
-   "city": "Pescara",
+   "observed_at": "2026-12-02",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-25&isReturn=true&originIata=BGY&destinationIata=TPS",
+   "city": "Trapani",
    "country": "Italia",
    "country_code": "it",
    "kpi": {
-    "km": 508,
-    "eur_km": 0.087,
+    "km": 893,
+    "eur_km": 0.044,
     "eur_h": 1.07,
-    "life": 72
+    "life": 69
    }
   },
   {
@@ -744,55 +744,6 @@
     "eur_km": 0.037,
     "eur_h": 1.09,
     "life": 71
-   }
-  },
-  {
-   "origin": "VRN",
-   "destination": "TIA",
-   "out_date": "2027-01-22",
-   "ret_date": "2027-01-24",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-01-22"
-   ],
-   "outbound": {
-    "from": "VRN",
-    "to": "TIA",
-    "flight": "FR5645",
-    "airline": "Ryanair",
-    "departure": "2027-01-22T08:20+01:00",
-    "arrival": "2027-01-22T09:55+01:00"
-   },
-   "inbound": {
-    "from": "TIA",
-    "to": "VRN",
-    "flight": "FR8132",
-    "airline": "Ryanair",
-    "departure": "2027-01-24T16:50+01:00",
-    "arrival": "2027-01-24T18:35+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 34.98,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 31.9,
-   "price_per_hour": 1.1,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-02",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-24&isReturn=true&originIata=VRN&destinationIata=TIA",
-   "city": "Tirana",
-   "country": "Albania",
-   "country_code": "al",
-   "kpi": {
-    "km": 839,
-    "eur_km": 0.042,
-    "eur_h": 1.1,
-    "life": 75
    }
   },
   {
@@ -944,105 +895,51 @@
   },
   {
    "origin": "BGY",
-   "destination": "NRN",
-   "out_date": "2027-02-06",
-   "ret_date": "2027-02-09",
+   "destination": "PSR",
+   "out_date": "2027-03-26",
+   "ret_date": "2027-03-29",
    "nights": 3,
-   "type": "ponte",
-   "leave_days": 2,
-   "leave_dates": [
-    "2027-02-08",
-    "2027-02-09"
-   ],
-   "holidays": [
-    "Carnevale (scuole)"
-   ],
-   "needs_parent_leave": true,
-   "outbound": {
-    "from": "BGY",
-    "to": "NRN",
-    "flight": "FR3460",
-    "airline": "Ryanair",
-    "departure": "2027-02-06T10:15+01:00",
-    "arrival": "2027-02-06T12:00+01:00"
-   },
-   "inbound": {
-    "from": "NRN",
-    "to": "BGY",
-    "flight": "FR3461",
-    "airline": "Ryanair",
-    "departure": "2027-02-09T13:15+01:00",
-    "arrival": "2027-02-09T14:45+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 47.16,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 40.2,
-   "price_per_hour": 1.17,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&dateIn=2027-02-09&isReturn=true&originIata=BGY&destinationIata=NRN",
-   "city": "Düsseldorf",
-   "country": "Germania",
-   "country_code": "de",
-   "kpi": {
-    "km": 709,
-    "eur_km": 0.067,
-    "eur_h": 1.17,
-    "life": 71
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "CRV",
-   "out_date": "2027-02-19",
-   "ret_date": "2027-02-21",
-   "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-02-19"
+    "2027-03-26"
    ],
    "outbound": {
     "from": "BGY",
-    "to": "CRV",
-    "flight": "FR3396",
+    "to": "PSR",
+    "flight": "FR2322",
     "airline": "Ryanair",
-    "departure": "2027-02-19T06:20+01:00",
-    "arrival": "2027-02-19T08:05+01:00"
+    "departure": "2027-03-26T07:50+01:00",
+    "arrival": "2027-03-26T09:00+01:00"
    },
    "inbound": {
-    "from": "CRV",
+    "from": "PSR",
     "to": "BGY",
-    "flight": "FR3397",
+    "flight": "FR2294",
     "airline": "Ryanair",
-    "departure": "2027-02-21T16:20+01:00",
-    "arrival": "2027-02-21T18:05+01:00"
+    "departure": "2027-03-29T11:10+02:00",
+    "arrival": "2027-03-29T12:20+02:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 39.98,
+   "price": 48.98,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 33.2,
-   "price_per_hour": 1.2,
+   "useful_hours": 41.2,
+   "price_per_hour": 1.19,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-19&dateIn=2027-02-21&isReturn=true&originIata=BGY&destinationIata=CRV",
-   "city": "Crotone",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-26&dateIn=2027-03-29&isReturn=true&originIata=BGY&destinationIata=PSR",
+   "city": "Pescara",
    "country": "Italia",
    "country_code": "it",
    "kpi": {
-    "km": 958,
-    "eur_km": 0.042,
-    "eur_h": 1.2,
-    "life": 75
+    "km": 508,
+    "eur_km": 0.096,
+    "eur_h": 1.19,
+    "life": 72
    }
   },
   {
@@ -1100,52 +997,52 @@
    }
   },
   {
-   "origin": "VRN",
-   "destination": "BRI",
-   "out_date": "2027-02-12",
-   "ret_date": "2027-02-15",
-   "nights": 3,
+   "origin": "BGY",
+   "destination": "CRV",
+   "out_date": "2027-02-26",
+   "ret_date": "2027-02-28",
+   "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-02-15"
+    "2027-02-26"
    ],
    "outbound": {
-    "from": "VRN",
-    "to": "BRI",
-    "flight": "FR3997",
+    "from": "BGY",
+    "to": "CRV",
+    "flight": "FR3396",
     "airline": "Ryanair",
-    "departure": "2027-02-12T22:30+01:00",
-    "arrival": "2027-02-12T23:55+01:00"
+    "departure": "2027-02-26T06:20+01:00",
+    "arrival": "2027-02-26T08:05+01:00"
    },
    "inbound": {
-    "from": "BRI",
-    "to": "VRN",
-    "flight": "FR3996",
+    "from": "CRV",
+    "to": "BGY",
+    "flight": "FR3397",
     "airline": "Ryanair",
-    "departure": "2027-02-15T20:30+01:00",
-    "arrival": "2027-02-15T21:55+01:00"
+    "departure": "2027-02-28T16:20+01:00",
+    "arrival": "2027-02-28T18:05+01:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 46.62,
+   "price": 39.98,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 38.5,
-   "price_per_hour": 1.21,
+   "useful_hours": 33.2,
+   "price_per_hour": 1.2,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-12&dateIn=2027-02-15&isReturn=true&originIata=VRN&destinationIata=BRI",
-   "city": "Bari",
+   "observed_at": "2026-11-27",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-26&dateIn=2027-02-28&isReturn=true&originIata=BGY&destinationIata=CRV",
+   "city": "Crotone",
    "country": "Italia",
    "country_code": "it",
    "kpi": {
-    "km": 671,
-    "eur_km": 0.07,
-    "eur_h": 1.21,
-    "life": 69
+    "km": 958,
+    "eur_km": 0.042,
+    "eur_h": 1.2,
+    "life": 75
    }
   },
   {
@@ -1193,6 +1090,60 @@
    "kpi": {
     "km": 494,
     "eur_km": 0.063,
+    "eur_h": 1.21,
+    "life": 71
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "NRN",
+   "out_date": "2027-02-06",
+   "ret_date": "2027-02-09",
+   "nights": 3,
+   "type": "ponte",
+   "leave_days": 2,
+   "leave_dates": [
+    "2027-02-08",
+    "2027-02-09"
+   ],
+   "holidays": [
+    "Carnevale (scuole)"
+   ],
+   "needs_parent_leave": true,
+   "outbound": {
+    "from": "BGY",
+    "to": "NRN",
+    "flight": "FR3460",
+    "airline": "Ryanair",
+    "departure": "2027-02-06T10:15+01:00",
+    "arrival": "2027-02-06T12:00+01:00"
+   },
+   "inbound": {
+    "from": "NRN",
+    "to": "BGY",
+    "flight": "FR3461",
+    "airline": "Ryanair",
+    "departure": "2027-02-09T13:15+01:00",
+    "arrival": "2027-02-09T14:45+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 48.69,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 40.2,
+   "price_per_hour": 1.21,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&dateIn=2027-02-09&isReturn=true&originIata=BGY&destinationIata=NRN",
+   "city": "Düsseldorf",
+   "country": "Germania",
+   "country_code": "de",
+   "kpi": {
+    "km": 709,
+    "eur_km": 0.069,
     "eur_h": 1.21,
     "life": 71
    }
@@ -1350,6 +1301,55 @@
    }
   },
   {
+   "origin": "VRN",
+   "destination": "BRI",
+   "out_date": "2027-02-05",
+   "ret_date": "2027-02-07",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-02-05"
+   ],
+   "outbound": {
+    "from": "VRN",
+    "to": "BRI",
+    "flight": "FR3981",
+    "airline": "Ryanair",
+    "departure": "2027-02-05T07:40+01:00",
+    "arrival": "2027-02-05T09:05+01:00"
+   },
+   "inbound": {
+    "from": "BRI",
+    "to": "VRN",
+    "flight": "FR3996",
+    "airline": "Ryanair",
+    "departure": "2027-02-07T21:15+01:00",
+    "arrival": "2027-02-07T22:40+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 45.99,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 37.2,
+   "price_per_hour": 1.24,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-05&dateIn=2027-02-07&isReturn=true&originIata=VRN&destinationIata=BRI",
+   "city": "Bari",
+   "country": "Italia",
+   "country_code": "it",
+   "kpi": {
+    "km": 671,
+    "eur_km": 0.069,
+    "eur_h": 1.24,
+    "life": 77
+   }
+  },
+  {
    "origin": "TSF",
    "destination": "BUD",
    "out_date": "2027-01-08",
@@ -1396,6 +1396,104 @@
     "eur_km": 0.071,
     "eur_h": 1.25,
     "life": 68
+   }
+  },
+  {
+   "origin": "VRN",
+   "destination": "CAG",
+   "out_date": "2027-01-29",
+   "ret_date": "2027-01-31",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-01-29"
+   ],
+   "outbound": {
+    "from": "VRN",
+    "to": "CAG",
+    "flight": "FR322",
+    "airline": "Ryanair",
+    "departure": "2027-01-29T07:55+01:00",
+    "arrival": "2027-01-29T09:25+01:00"
+   },
+   "inbound": {
+    "from": "CAG",
+    "to": "VRN",
+    "flight": "FR321",
+    "airline": "Ryanair",
+    "departure": "2027-01-31T14:00+01:00",
+    "arrival": "2027-01-31T15:25+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 37.44,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 29.6,
+   "price_per_hour": 1.26,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isReturn=true&originIata=VRN&destinationIata=CAG",
+   "city": "Cagliari",
+   "country": "Italia",
+   "country_code": "it",
+   "kpi": {
+    "km": 700,
+    "eur_km": 0.054,
+    "eur_h": 1.26,
+    "life": 73
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "OTP",
+   "out_date": "2027-02-05",
+   "ret_date": "2027-02-07",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-02-05"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "OTP",
+    "flight": "FR259",
+    "airline": "Ryanair",
+    "departure": "2027-02-05T05:45+01:00",
+    "arrival": "2027-02-05T08:55+02:00"
+   },
+   "inbound": {
+    "from": "OTP",
+    "to": "BGY",
+    "flight": "FR260",
+    "airline": "Ryanair",
+    "departure": "2027-02-07T10:40+02:00",
+    "arrival": "2027-02-07T12:00+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 33.98,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 26.8,
+   "price_per_hour": 1.27,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-05&dateIn=2027-02-07&isReturn=true&originIata=BGY&destinationIata=OTP",
+   "city": "Bucarest",
+   "country": "Romania",
+   "country_code": "ro",
+   "kpi": {
+    "km": 1290,
+    "eur_km": 0.026,
+    "eur_h": 1.27,
+    "life": 72
    }
   },
   {
@@ -1494,55 +1592,6 @@
     "eur_km": 0.042,
     "eur_h": 1.28,
     "life": 69
-   }
-  },
-  {
-   "origin": "VRN",
-   "destination": "CAG",
-   "out_date": "2027-01-29",
-   "ret_date": "2027-01-31",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-01-29"
-   ],
-   "outbound": {
-    "from": "VRN",
-    "to": "CAG",
-    "flight": "FR322",
-    "airline": "Ryanair",
-    "departure": "2027-01-29T07:55+01:00",
-    "arrival": "2027-01-29T09:25+01:00"
-   },
-   "inbound": {
-    "from": "CAG",
-    "to": "VRN",
-    "flight": "FR321",
-    "airline": "Ryanair",
-    "departure": "2027-01-31T14:00+01:00",
-    "arrival": "2027-01-31T15:25+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 39.17,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 29.6,
-   "price_per_hour": 1.32,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-26",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-01-31&isReturn=true&originIata=VRN&destinationIata=CAG",
-   "city": "Cagliari",
-   "country": "Italia",
-   "country_code": "it",
-   "kpi": {
-    "km": 700,
-    "eur_km": 0.056,
-    "eur_h": 1.32,
-    "life": 73
    }
   },
   {
@@ -2002,55 +2051,6 @@
   },
   {
    "origin": "BGY",
-   "destination": "OTP",
-   "out_date": "2027-01-30",
-   "ret_date": "2027-02-01",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-02-01"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "OTP",
-    "flight": "W43132",
-    "airline": "Wizz Air Malta",
-    "departure": "2027-01-30T08:10+01:00",
-    "arrival": "2027-01-30T11:25+02:00"
-   },
-   "inbound": {
-    "from": "OTP",
-    "to": "BGY",
-    "flight": "W43135",
-    "airline": "Wizz Air Malta",
-    "departure": "2027-02-01T19:30+02:00",
-    "arrival": "2027-02-01T21:00+01:00"
-   },
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "price": 47.0,
-   "currency": "EUR",
-   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
-   "useful_hours": 33.1,
-   "price_per_hour": 1.42,
-   "unmissable": false,
-   "source": "kiwi",
-   "observed_at": "2026-11-27",
-   "link": "https://kiwi.com/u/ucpn2vuknm",
-   "city": "Bucarest",
-   "country": "Romania",
-   "country_code": "ro",
-   "kpi": {
-    "km": 1290,
-    "eur_km": 0.036,
-    "eur_h": 1.42,
-    "life": 75
-   }
-  },
-  {
-   "origin": "BGY",
    "destination": "MLA",
    "out_date": "2026-12-17",
    "ret_date": "2026-12-19",
@@ -2296,6 +2296,60 @@
   },
   {
    "origin": "BGY",
+   "destination": "KTW",
+   "out_date": "2027-02-06",
+   "ret_date": "2027-02-09",
+   "nights": 3,
+   "type": "ponte",
+   "leave_days": 2,
+   "leave_dates": [
+    "2027-02-08",
+    "2027-02-09"
+   ],
+   "holidays": [
+    "Carnevale (scuole)"
+   ],
+   "needs_parent_leave": true,
+   "outbound": {
+    "from": "BGY",
+    "to": "KTW",
+    "flight": "FR3408",
+    "airline": "Ryanair",
+    "departure": "2027-02-06T20:50+01:00",
+    "arrival": "2027-02-06T22:35+01:00"
+   },
+   "inbound": {
+    "from": "KTW",
+    "to": "BGY",
+    "flight": "FR3409",
+    "airline": "Ryanair",
+    "departure": "2027-02-09T09:15+01:00",
+    "arrival": "2027-02-09T11:05+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 41.5,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 28.0,
+   "price_per_hour": 1.48,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-03",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&dateIn=2027-02-09&isReturn=true&originIata=BGY&destinationIata=KTW",
+   "city": "Katowice",
+   "country": "Polonia",
+   "country_code": "pl",
+   "kpi": {
+    "km": 876,
+    "eur_km": 0.047,
+    "eur_h": 1.48,
+    "life": 64
+   }
+  },
+  {
+   "origin": "BGY",
    "destination": "BER",
    "out_date": "2027-01-09",
    "ret_date": "2027-01-11",
@@ -2443,55 +2497,6 @@
     "eur_km": 0.03,
     "eur_h": 1.54,
     "life": 70
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "BDS",
-   "out_date": "2027-02-26",
-   "ret_date": "2027-02-28",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-02-26"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "BDS",
-    "flight": "FR2864",
-    "airline": "Ryanair",
-    "departure": "2027-02-26T05:55+01:00",
-    "arrival": "2027-02-26T07:35+01:00"
-   },
-   "inbound": {
-    "from": "BDS",
-    "to": "BGY",
-    "flight": "FR2865",
-    "airline": "Ryanair",
-    "departure": "2027-02-28T14:55+01:00",
-    "arrival": "2027-02-28T16:35+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 50.51,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 32.3,
-   "price_per_hour": 1.56,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-11-27",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-26&dateIn=2027-02-28&isReturn=true&originIata=BGY&destinationIata=BDS",
-   "city": "Brindisi",
-   "country": "Italia",
-   "country_code": "it",
-   "kpi": {
-    "km": 870,
-    "eur_km": 0.058,
-    "eur_h": 1.56,
-    "life": 75
    }
   }
  ]
