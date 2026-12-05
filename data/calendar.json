@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-05",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -151,9 +151,9 @@
  },
  "bridges": [
   {
-   "out": "2026-12-04",
+   "out": "2026-12-05",
    "ret": "2026-12-08",
-   "nights": 4,
+   "nights": 3,
    "type": "ponte",
    "leave_days": 1,
    "leave_dates": [
@@ -395,6 +395,21 @@
    "leave_dates": [],
    "holidays": [
     "Ognissanti"
+   ],
+   "needs_parent_leave": false
+  },
+  {
+   "out": "2027-12-03",
+   "ret": "2027-12-08",
+   "nights": 5,
+   "type": "ponte",
+   "leave_days": 2,
+   "leave_dates": [
+    "2027-12-06",
+    "2027-12-07"
+   ],
+   "holidays": [
+    "Immacolata"
    ],
    "needs_parent_leave": false
   }
