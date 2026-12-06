@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -151,9 +151,9 @@
  },
  "bridges": [
   {
-   "out": "2026-12-05",
+   "out": "2026-12-06",
    "ret": "2026-12-08",
-   "nights": 3,
+   "nights": 2,
    "type": "ponte",
    "leave_days": 1,
    "leave_dates": [

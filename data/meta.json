@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-05T02:32:24+00:00",
+ "run_at": "2026-12-06T01:48:05+00:00",
  "sources": {
   "ryanair": {
    "enabled": true,
    "cap": 160,
-   "calls": 160,
-   "ok": 160,
+   "calls": 104,
+   "ok": 104,
    "errors": 0,
-   "offers": 1139,
+   "offers": 668,
    "last_error": null,
-   "due_not_picked": "possibile arretrato"
+   "due_not_picked": null
   },
   "skiplagged": {
    "enabled": false
@@ -23,32 +23,32 @@
    "calls": 150,
    "ok": 150,
    "errors": 0,
-   "offers": 89,
+   "offers": 158,
    "last_error": null,
    "routes": 32
   }
  },
  "warnings": [],
  "discards": {
-  "FIN-12": 714,
-  "JOB-09": 1778,
-  "SEL-01": 956,
-  "SEL-02": 118,
-  "SEL-08": 207
+  "FIN-12": 367,
+  "JOB-09": 1150,
+  "SEL-01": 709,
+  "SEL-02": 96,
+  "SEL-08": 162
  },
  "coverage_ryanair": {
   "VRN": {
-   "pairs": 162,
-   "fresh": 141
+   "pairs": 160,
+   "fresh": 160
   },
   "BGY": {
-   "pairs": 162,
-   "fresh": 143
+   "pairs": 160,
+   "fresh": 160
   },
   "TSF": {
-   "pairs": 162,
-   "fresh": 143
+   "pairs": 160,
+   "fresh": 160
   }
  },
- "seconds": 807
+ "seconds": 718
 }
