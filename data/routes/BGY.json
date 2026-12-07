@@ -524,7 +524,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Cluj",
    "city": "Cluj",
    "country": "Romania",
@@ -567,7 +567,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Craiova International Airport",
    "city": "Craiova",
    "country_code": "ro",
@@ -633,7 +633,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Catania",
    "city": "Catania",
    "country": "Italia",
@@ -887,7 +887,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Iasi",
    "city": "IASI",
    "country": "Romania",
@@ -1424,7 +1424,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Bucharest (Otopeni)",
    "city": "Bucarest",
    "country": "Romania",
@@ -1706,7 +1706,7 @@
     "2027-01",
     "2027-03"
    ],
-   "last_confirmed": "2026-12-05",
+   "last_confirmed": "2026-12-07",
    "name": "Chişinău International Airport",
    "city": "Chişinău",
    "country": "Moldavia",
@@ -1760,7 +1760,7 @@
     "2027-02",
     "2027-03"
    ],
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Suceava Ștefan cel Mare International Airport",
    "city": "Suceava",
    "country_code": "ro",
@@ -1836,7 +1836,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Sofia",
    "city": "Sofia",
    "country": "Bulgaria",
@@ -1945,7 +1945,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -2137,7 +2137,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Varsavia (Chopin)",
    "city": "Varsavia",
    "country": "Polonia",
@@ -2264,5 +2264,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }

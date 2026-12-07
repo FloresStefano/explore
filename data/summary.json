@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-06T01:48:05+00:00",
- "generated": "2026-12-06",
- "offers": 4122,
+ "run_at": "2026-12-07T01:56:47+00:00",
+ "generated": "2026-12-07",
+ "offers": 4123,
  "destinations": 88,
  "countries": 29,
  "by_type": {
   "weekend+": {
-   "offers": 2868,
+   "offers": 2864,
    "min_price": 29.98,
    "cheapest": {
     "from": "VRN",
@@ -25,7 +25,7 @@
    }
   },
   "weekend": {
-   "offers": 701,
+   "offers": 706,
    "min_price": 30.98,
    "cheapest": {
     "from": "TSF",
@@ -66,7 +66,7 @@
  "top_countries": [
   {
    "country": "Italia",
-   "offers": 830,
+   "offers": 832,
    "min_price": 29.98,
    "cities": [
     "Trapani",
@@ -79,8 +79,8 @@
     "Napoli"
    ],
    "types": {
-    "weekend+": 591,
-    "weekend": 134,
+    "weekend+": 592,
+    "weekend": 135,
     "ponte": 105
    }
   },
@@ -99,7 +99,7 @@
   },
   {
    "country": "Polonia",
-   "offers": 358,
+   "offers": 364,
    "min_price": 30.11,
    "cities": [
     "Breslavia",
@@ -111,8 +111,8 @@
     "Lodz"
    ],
    "types": {
-    "weekend+": 257,
-    "weekend": 45,
+    "weekend+": 264,
+    "weekend": 44,
     "ponte": 56
    }
   },
@@ -131,14 +131,14 @@
   },
   {
    "country": "Albania",
-   "offers": 396,
+   "offers": 390,
    "min_price": 31.98,
    "cities": [
     "Tirana"
    ],
    "types": {
-    "weekend+": 279,
-    "weekend": 62,
+    "weekend+": 268,
+    "weekend": 67,
     "ponte": 55
    }
   },
@@ -177,7 +177,7 @@
   },
   {
    "country": "Romania",
-   "offers": 343,
+   "offers": 344,
    "min_price": 33.98,
    "cities": [
     "Bucarest",
@@ -187,7 +187,7 @@
     "Suceava"
    ],
    "types": {
-    "weekend+": 245,
+    "weekend+": 246,
     "weekend": 60,
     "ponte": 38
    }
@@ -555,25 +555,25 @@
  ],
  "airlines": {
   "Ryanair": 3625,
-  "Wizz Air Malta": 346,
-  "Volotea": 89,
-  "Wizz Air": 54,
-  "easyJet": 12,
+  "Wizz Air Malta": 341,
+  "Volotea": 91,
+  "Wizz Air": 59,
+  "easyJet": 11,
   "Aeroitalia": 11,
   "HiSky Europe": 4,
   "Royal Air Maroc": 2
  },
  "sources": {
   "ryanair": {
-   "calls": 104,
-   "ok": 104,
+   "calls": 0,
+   "ok": 0,
    "errors": 0
   },
   "skiplagged": {},
   "skiplagged_route": {},
   "kiwi": {
-   "calls": 150,
-   "ok": 150,
+   "calls": 136,
+   "ok": 136,
    "errors": 0
   }
  }

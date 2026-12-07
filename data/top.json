@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "offers": [
   {
    "origin": "TSF",
@@ -1546,55 +1546,6 @@
    }
   },
   {
-   "origin": "BGY",
-   "destination": "CRA",
-   "out_date": "2027-03-05",
-   "ret_date": "2027-03-08",
-   "nights": 3,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-03-08"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "CRA",
-    "flight": "W43772",
-    "airline": "Wizz Air Malta",
-    "departure": "2027-03-05T21:00+01:00",
-    "arrival": "2027-03-05T23:55"
-   },
-   "inbound": {
-    "from": "CRA",
-    "to": "BGY",
-    "flight": "W43771",
-    "airline": "Wizz Air Malta",
-    "departure": "2027-03-08T14:30",
-    "arrival": "2027-03-08T15:40+01:00"
-   },
-   "airlines": [
-    "Wizz Air Malta"
-   ],
-   "price": 44.0,
-   "currency": "EUR",
-   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
-   "useful_hours": 32.5,
-   "price_per_hour": 1.35,
-   "unmissable": false,
-   "source": "kiwi",
-   "observed_at": "2026-11-29",
-   "link": "https://kiwi.com/u/dfz88vhrds",
-   "city": "Craiova",
-   "country": "Romania",
-   "country_code": "ro",
-   "kpi": {
-    "km": 1124,
-    "eur_km": 0.039,
-    "eur_h": 1.35,
-    "life": 66
-   }
-  },
-  {
    "origin": "VRN",
    "destination": "TPS",
    "out_date": "2027-01-15",
@@ -2139,6 +2090,55 @@
     "km": 1332,
     "eur_km": 0.034,
     "eur_h": 1.47,
+    "life": 66
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "CRA",
+   "out_date": "2027-01-29",
+   "ret_date": "2027-02-01",
+   "nights": 3,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-02-01"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "CRA",
+    "flight": "W43772",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-01-29T21:00+01:00",
+    "arrival": "2027-01-29T23:55"
+   },
+   "inbound": {
+    "from": "CRA",
+    "to": "BGY",
+    "flight": "W43771",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-02-01T14:30",
+    "arrival": "2027-02-01T15:40+01:00"
+   },
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "price": 48.0,
+   "currency": "EUR",
+   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
+   "useful_hours": 32.5,
+   "price_per_hour": 1.48,
+   "unmissable": false,
+   "source": "kiwi",
+   "observed_at": "2026-12-06",
+   "link": "https://kiwi.com/u/gv4c5ncysz",
+   "city": "Craiova",
+   "country": "Romania",
+   "country_code": "ro",
+   "kpi": {
+    "km": 1124,
+    "eur_km": 0.043,
+    "eur_h": 1.48,
     "life": 66
    }
   },

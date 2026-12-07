@@ -668,7 +668,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-07",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -807,5 +807,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
