@@ -1,13 +1,13 @@
 {
- "run_at": "2026-12-07T01:56:47+00:00",
+ "run_at": "2026-12-08T06:47:57+00:00",
  "sources": {
   "ryanair": {
    "enabled": true,
    "cap": 160,
-   "calls": 0,
-   "ok": 0,
+   "calls": 101,
+   "ok": 101,
    "errors": 0,
-   "offers": 0,
+   "offers": 407,
    "last_error": null,
    "due_not_picked": null
   },
@@ -20,21 +20,21 @@
   "kiwi": {
    "enabled": true,
    "cap": 150,
-   "calls": 136,
-   "ok": 136,
+   "calls": 125,
+   "ok": 125,
    "errors": 0,
-   "offers": 185,
+   "offers": 85,
    "last_error": null,
    "routes": 32
   }
  },
  "warnings": [],
  "discards": {
-  "FIN-12": 141,
-  "JOB-09": 129,
-  "SEL-01": 259,
-  "SEL-02": 46,
-  "SEL-08": 42
+  "FIN-12": 448,
+  "JOB-09": 1694,
+  "SEL-01": 512,
+  "SEL-02": 60,
+  "SEL-08": 34
  },
  "coverage_ryanair": {
   "VRN": {
@@ -50,5 +50,5 @@
    "fresh": 160
   }
  },
- "seconds": 603
+ "seconds": 639
 }
