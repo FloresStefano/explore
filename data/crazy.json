@@ -1,18 +1,10 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "version": 3,
  "items": {
-  "TSF-CRL-2026-12-11-2026-12-12": {
-   "title": "Weekend a Charleroi, castelli e birra",
-   "text": "Si parte venerdì 11 dicembre alle 12:55 si torna a casa sabato 12 dicembre alle 19:30 da Treviso, con 1 giorno di ferie. 15 ore nette da godersi per 38,98 euro."
-  },
   "VRN-TPS-2026-12-11-2026-12-13": {
    "title": "Weekend lungo a Trapani, mare e divertimento",
    "text": "Da Verona, si parte venerdì 11 dicembre alle 12:35 e si torna a casa domenica 13 dicembre alle 13:10. Con 1 giorno di ferie e 22 ore nette da godersi. 35,98 euro"
-  },
-  "VRN-SUF-2026-12-11-2026-12-12": {
-   "title": "Weekend lungo sul sole di Lamezia",
-   "text": "Da Verona venerdì 11 dicembre alle 08:05 si parte per un weekend lungo a Lamezia in Italia, tornando a casa sabato 12 dicembre alle 22:30. Si hanno 22 ore nette da godersi. Con 1 giorno di ferie. 38,90 euro."
   },
   "BGY-WMI-2026-12-11-2026-12-12": {
    "title": "Weekend lungo Varsavia capitale affascinante",
@@ -34,9 +26,17 @@
    "title": "Weekend lungo a Malta, tra mare",
    "text": "Da Treviso sabato 12 dicembre alle 11:00 si parte per un weekend lungo a Malta, tornando a casa lunedì 14 dicembre alle 15:00. 25 ore nette da godersi. Con 1 giorno di ferie. 31,98 euro."
   },
+  "BGY-TPS-2026-12-12-2026-12-14": {
+   "title": "Sole e sale in Sicilia",
+   "text": "Si parte da Bergamo sabato 12 dicembre alle 09:00 e si torna a casa lunedì 14 dicembre alle 20:10. 33 ore nette da godersi. Un weekend lungo con 1 giorno di ferie, a Trapani, Italia, per 37,24 euro."
+  },
   "TSF-TIA-2026-12-12-2026-12-14": {
    "title": "Weekend lungo a Tirana, tra storia",
    "text": "Da Treviso sabato 12 dicembre alle 18:10 si parte per un weekend lungo a Tirana in Albania, tornando a casa lunedì 14 dicembre alle 21:10. 25 ore nette da godersi. Con 1 giorno di ferie. 29,98 euro."
+  },
+  "BGY-GDN-2026-12-12-2026-12-14": {
+   "title": "Storia e vento dal Baltico",
+   "text": "Da Bergamo sabato 12 dicembre alle 06:10 a Danzica, Polonia, con un weekend lungo con 1 giorno di ferie. Si rientra lunedì 14 dicembre alle 15:30. 30 ore nette e 47,48 euro."
   },
   "BGY-TIA-2026-12-12-2026-12-14": {
    "title": "Tirana: tra storia e modernità",
@@ -46,33 +46,13 @@
    "title": "Weekend lungo al sole di Lamezia",
    "text": "Da Bergamo sabato 12 dicembre alle 18:50 si parte per un weekend lungo a Lamezia in Italia, tornando a casa lunedì 14 dicembre alle 22:15. 25 ore nette da godersi. Con 1 giorno di ferie. 29,98 euro."
   },
-  "TSF-BUD-2026-12-13-2026-12-14": {
-   "title": "Budapest, fiume Danubio e terme",
-   "text": "Si parte domenica 13 dicembre alle 13:40 da Treviso e si torna a casa lunedì 14 dicembre alle 16:20, con 11 ore nette da godersi, con 1 giorno di ferie. Il prezzo è di 41,98 euro."
-  },
-  "BGY-KTW-2026-12-13-2026-12-14": {
-   "title": "Katowice: cultura e natura polacca",
-   "text": "Si parte da Bergamo domenica 13 dicembre alle 15:10 e si torna lunedì 14 dicembre alle 15:55. Con 1 giorno di ferie si hanno 8 ore nette da godersi. Il viaggio costa 31,32 euro."
-  },
   "VRN-TIA-2026-12-13-2026-12-14": {
    "title": "Balcani con 1 giorno di ferie",
    "text": "In Albania si parte domenica 13 dicembre alle 08:25 e si torna a casa lunedì 14 dicembre alle 22:15 da Verona. Weekend lungo con 1 giorno di ferie, 22 ore nette da godersi. 31,98 euro"
   },
-  "TSF-TIA-2026-12-13-2026-12-14": {
-   "title": "Weekend lungo a Tirana, tra storia",
-   "text": "Da Treviso domenica 13 dicembre alle 10:50 si parte per un weekend lungo a Tirana in Albania, tornando a casa lunedì 14 dicembre alle 13:05. 10 ore nette da godersi. Con 1 giorno di ferie. 29,98 euro."
-  },
-  "BGY-SUF-2026-12-13-2026-12-14": {
-   "title": "Weekend lungo a Lamezia con la ferie",
-   "text": "Si parte da Bergamo domenica 13 dicembre alle 08:25 e si torna a casa lunedì 14 dicembre alle 13:50. Con 1 giorno di ferie e 13 ore nette da godersi. Prezzo 36,42 euro. Per chi ama il caldo e i paesaggi."
-  },
-  "BGY-GDN-2026-12-13-2026-12-14": {
-   "title": "Danzica, storia e mare del Baltico",
-   "text": "Da Bergamo, si parte domenica 13 dicembre alle 12:25 e si torna a casa lunedì 14 dicembre alle 15:30 con 1 giorno di ferie. 10 ore nette da godersi per 43,53 euro."
-  },
-  "TSF-BVA-2026-12-13-2026-12-14": {
-   "title": "Parigi, croissant e amore",
-   "text": "Dalla Veneta Treviso, si parte domenica 13 dicembre alle 07:50 si torna a casa lunedì 14 dicembre alle 14:10 con 1 giorno di ferie. 14 ore nette da godersi per 45,48 euro."
+  "BGY-KTW-2026-12-13-2026-12-14": {
+   "title": "Katowice: cultura e natura polacca",
+   "text": "Si parte da Bergamo domenica 13 dicembre alle 15:10 e si torna lunedì 14 dicembre alle 15:55. Con 1 giorno di ferie si hanno 8 ore nette da godersi. Il viaggio costa 31,32 euro."
   },
   "BGY-MLA-2026-12-13-2026-12-14": {
    "title": "Weekend lungo a Malta",
@@ -86,13 +66,9 @@
    "title": "Sole e mare spagnolo",
    "text": "Da Bergamo si parte giovedì 17 dicembre alle 20:25 per Alicante, si torna domenica 20 dicembre alle 23:59, con 1 giorno di ferie. 40 ore nette da godersi, a 39,53 euro."
   },
-  "BGY-PSR-2026-12-18-2026-12-20": {
-   "title": "Abitudini abruzzesi in un weekend",
-   "text": "Da Bergamo si parte venerdì 18 dicembre alle 07:50 per Pescara, si torna domenica 20 dicembre alle 18:35, con 1 giorno di ferie. 33 ore nette da godersi, a 30,85 euro."
-  },
-  "BGY-PSR-2026-12-18-2026-12-19": {
-   "title": "Abitudini abruzzesi in un weekend",
-   "text": "Da Bergamo si parte venerdì 18 dicembre alle 07:50 per Pescara, si torna sabato 19 dicembre alle 14:55, con 1 giorno di ferie. 16 ore nette da godersi, a 32,20 euro."
+  "BGY-POZ-2026-12-18-2026-12-19": {
+   "title": "Polonia in un weekend",
+   "text": "Da Bergamo si parte venerdì 18 dicembre alle 08:15 per Poznań, si torna sabato 19 dicembre alle 16:55, con 1 giorno di ferie. 16 ore nette da godersi, a 38,68 euro."
   },
   "TSF-MLA-2026-12-18-2026-12-19": {
    "title": "Weekend di sole a Malta",
@@ -106,25 +82,21 @@
    "title": "Varsavia, cultura e tradizione polacca",
    "text": "Da Bergamo, si parte venerdì 18 dicembre alle 08:50 si torna a casa domenica 20 dicembre alle 16:15 con 1 giorno di ferie. 28 ore nette da godersi per 43,34 euro."
   },
-  "BGY-POZ-2026-12-18-2026-12-19": {
-   "title": "Polonia in un weekend",
-   "text": "Da Bergamo si parte venerdì 18 dicembre alle 08:15 per Poznań, si torna sabato 19 dicembre alle 16:55, con 1 giorno di ferie. 16 ore nette da godersi, a 38,68 euro."
-  },
   "BGY-MLA-2026-12-18-2026-12-19": {
    "title": "Malta, sole e mare mediterraneo",
    "text": "Da Bergamo, si parte venerdì 18 dicembre alle 15:35 si torna a casa sabato 19 dicembre alle 22:10 con 1 giorno di ferie. 14 ore nette da godersi per 45,98 euro."
-  },
-  "BGY-KTW-2026-12-18-2026-12-20": {
-   "title": "Industria e natale a Katowice",
-   "text": "Da Bergamo a Katowice, Polonia, si parte venerdì 18 dicembre alle 15:25 e si torna domenica 20 dicembre alle 14:45. Weekend lungo con 1 giorno di ferie, 21 ore nette da godersi. Il tutto a 45,42 euro"
   },
   "BGY-KRK-2026-12-18-2026-12-19": {
    "title": "Cracovia, storia e castelli reali",
    "text": "Da Bergamo, si parte venerdì 18 dicembre alle 08:05 si torna a casa sabato 19 dicembre alle 22:10 con 1 giorno di ferie. 22 ore nette da godersi per 49,98 euro."
   },
-  "TSF-WMI-2026-12-18-2026-12-20": {
-   "title": "Weekend lungo: Varsavia, storia e cultura",
-   "text": "Con Bergamo, si parte venerdì 18 dicembre alle 16:20 e si torna domenica 20 dicembre alle 13:00. 1 giorno di ferie. 18 ore nette da godersi. 38,98 euro."
+  "BGY-KTW-2026-12-18-2026-12-20": {
+   "title": "Industria e natale a Katowice",
+   "text": "Da Bergamo a Katowice, Polonia, si parte venerdì 18 dicembre alle 15:25 e si torna domenica 20 dicembre alle 14:45. Weekend lungo con 1 giorno di ferie, 21 ore nette da godersi. Il tutto a 45,42 euro"
+  },
+  "BGY-PSR-2026-12-18-2026-12-20": {
+   "title": "Abitudini abruzzesi in un weekend",
+   "text": "Da Bergamo si parte venerdì 18 dicembre alle 07:50 per Pescara, si torna domenica 20 dicembre alle 18:35, con 1 giorno di ferie. 33 ore nette da godersi, a 30,85 euro."
   },
   "TSF-MLA-2026-12-19-2026-12-21": {
    "title": "Weekend lungo a Malta, con 1 giorno di ferie",
@@ -133,10 +105,6 @@
   "TSF-WMI-2026-12-20-2026-12-21": {
    "title": "Polonia in un weekend",
    "text": "Si parte domenica 20 dicembre alle 13:25 da Treviso per Varsavia, si torna lunedì 21 dicembre alle 14:45, con 1 giorno di ferie. 9 ore nette da godersi, a 46,98 euro."
-  },
-  "BGY-PSR-2027-01-01-2027-01-02": {
-   "title": "Pescara, sole e mare adriatico",
-   "text": "Da Bergamo, si parte venerdì 1 gennaio alle 07:50 si torna a casa sabato 2 gennaio alle 14:55 senza ferie. 16 ore nette da godersi per 47,98 euro."
   },
   "TSF-CRL-2027-01-07-2027-01-09": {
    "title": "Weekend lungo a Charleroi, con 1 giorno di ferie",
@@ -166,13 +134,17 @@
    "title": "Weekend a Charleroi, con 1 giorno di ferie",
    "text": "Si parte per Charleroi venerdì 8 gennaio alle 08:20 da Treviso e si torna sabato 9 gennaio alle 13:15. Weekend lungo con 1 giorno di ferie, 13 ore nette. 40,57 euro"
   },
+  "TSF-PMI-2027-01-08-2027-01-10": {
+   "title": "Sole e mare a Mallorca",
+   "text": "Si parte venerdì 8 gennaio alle 21:10 da Treviso, per un weekend a Palma di Maiorca, Spagna, senza ferie. Si torna domenica 10 gennaio alle 14:45, 17 ore nette e 43,98 euro."
+  },
   "TSF-BUD-2027-01-08-2027-01-11": {
    "title": "Weekend lungo a Budapest, con 1 giorno di ferie",
    "text": "Da Treviso si parte venerdì 8 gennaio alle 20:30 per Budapest e si torna lunedì 11 gennaio alle 16:20. Weekend lungo con 1 giorno di ferie, 33 ore nette. 39,98 euro"
   },
-  "TSF-MLA-2027-01-09-2027-01-10": {
-   "title": "Weekend a Malta, senza ferie",
-   "text": "Da Treviso si parte sabato 9 gennaio alle 11:00 per Malta e si torna domenica 10 gennaio alle 16:35. 13 ore nette, 39,98 euro"
+  "BGY-WAW-2027-01-08-2027-01-09": {
+   "title": "Treni e panini a Varsavia",
+   "text": "Un weekend lungo da Bergamo venerdì 8 gennaio alle 08:20, con 1 giorno di ferie, a Varsavia, Polonia. Si rientra sabato 9 gennaio alle 19:55, 18 ore nette e 49,00 euro."
   },
   "TSF-MLA-2027-01-09-2027-01-11": {
    "title": "Malta: sole e storia antica",
@@ -198,6 +170,10 @@
    "title": "Bristol, musica e pub storici",
    "text": "Da Bergamo, si parte sabato 9 gennaio alle 21:00 si torna a casa lunedì 11 gennaio alle 18:15 con 1 giorno di ferie. 19 ore nette da godersi per 43,98 euro."
   },
+  "TSF-MLA-2027-01-09-2027-01-10": {
+   "title": "Weekend a Malta, senza ferie",
+   "text": "Da Treviso si parte sabato 9 gennaio alle 11:00 per Malta e si torna domenica 10 gennaio alle 16:35. 13 ore nette, 39,98 euro"
+  },
   "TSF-VIE-2027-01-09-2027-01-11": {
    "title": "Weekend lungo: Vienna, palazzi e cibo",
    "text": "Da Treviso, si parte sabato 9 gennaio alle 08:40 e si atterra a casa lunedì 11 gennaio alle 11:30. 1 giorno di ferie. 25 ore nette da godersi. 46,98 euro."
@@ -210,6 +186,10 @@
    "title": "Cracovia, cultura e bagni termali",
    "text": "Da Bergamo, si parte sabato 9 gennaio alle 08:25 si torna a casa lunedì 11 gennaio alle 13:20 con 1 giorno di ferie. 26 ore nette da godersi per 41,98 euro."
   },
+  "BGY-BHX-2027-01-09-2027-01-11": {
+   "title": "Fabriche e birre in Gran Bretagna",
+   "text": "Si parte da Bergamo sabato 9 gennaio alle 22:25 per Birmingham, Regno Unito, per un weekend lungo con 1 giorno di ferie. Si torna lunedì 11 gennaio alle 21:05, 22 ore nette e 44,31 euro."
+  },
   "TSF-BUD-2027-01-09-2027-01-11": {
    "title": "Weekend lungo a Budapest con ferie",
    "text": "Da Treviso si parte sabato 9 gennaio alle 15:20 e si torna a casa lunedì 11 gennaio alle 16:20. Con 1 giorno di ferie e 23 ore nette da godersi. Prezzo 43,98 euro. Per chi ama i bagni termali e i castelli."
@@ -217,10 +197,6 @@
   "TSF-BUD-2027-01-10-2027-01-11": {
    "title": "Termali e storia a Budapest",
    "text": "Da Treviso a Budapest, Ungheria, si parte domenica 10 gennaio alle 13:40 e si torna lunedì 11 gennaio alle 16:20. Weekend lungo con 1 giorno di ferie, 11 ore nette, 37,98 euro"
-  },
-  "TSF-ALC-2027-01-10-2027-01-11": {
-   "title": "Alicante, sole e paella",
-   "text": "Si parte domenica 10 gennaio alle 10:10 da Treviso e si torna a casa lunedì 11 gennaio alle 15:15, con 12 ore nette da godersi, con 1 giorno di ferie. Il prezzo è 38,23 euro."
   },
   "TSF-WMI-2027-01-10-2027-01-11": {
    "title": "Varsavia, breve ma intenso viaggio",
@@ -234,45 +210,45 @@
    "title": "Malaga, tapas e sole spagnolo",
    "text": "Con 1 giorno di ferie, si parte giovedì 14 gennaio alle 20:35 da Treviso e si torna a casa sabato 16 gennaio alle 20:15. 22 ore nette e 43,98 euro"
   },
-  "VRN-TPS-2027-01-15-2027-01-17": {
-   "title": "Weekend lungo a Trapani, con 1 giorno di ferie",
-   "text": "Da Verona si parte venerdì 15 gennaio alle 12:35 per Trapani e si torna domenica 17 gennaio alle 13:10. Weekend lungo con 1 giorno di ferie, 22 ore nette. 39,98 euro"
-  },
   "VRN-SUF-2027-01-15-2027-01-16": {
    "title": "Weekend a Lamezia, con 1 giorno di ferie",
    "text": "Da Verona si parte venerdì 15 gennaio alle 08:05 per Lamezia e si torna sabato 16 gennaio alle 22:30. Weekend lungo con 1 giorno di ferie, 22 ore nette. 39,98 euro"
-  },
-  "VRN-TIA-2027-01-15-2027-01-16": {
-   "title": "Weekend a Tirana, con 1 giorno di ferie",
-   "text": "Da Verona si parte venerdì 15 gennaio alle 08:20 per Tirana e si torna sabato 16 gennaio alle 15:55. Weekend lungo con 1 giorno di ferie, 15 ore nette. 39,98 euro"
   },
   "VRN-CTA-2027-01-15-2027-01-16": {
    "title": "Etna e mare a Catania",
    "text": "Da Verona a Catania, Italia, si parte venerdì 15 gennaio alle 12:50 e si torna sabato 16 gennaio alle 22:45. Weekend lungo con 1 giorno di ferie, 17 ore nette. 32,00 euro"
   },
+  "VRN-TIA-2027-01-15-2027-01-16": {
+   "title": "Weekend a Tirana, con 1 giorno di ferie",
+   "text": "Da Verona si parte venerdì 15 gennaio alle 08:20 per Tirana e si torna sabato 16 gennaio alle 15:55. Weekend lungo con 1 giorno di ferie, 15 ore nette. 39,98 euro"
+  },
+  "VRN-TPS-2027-01-15-2027-01-17": {
+   "title": "Weekend lungo a Trapani, con 1 giorno di ferie",
+   "text": "Da Verona si parte venerdì 15 gennaio alle 12:35 per Trapani e si torna domenica 17 gennaio alle 13:10. Weekend lungo con 1 giorno di ferie, 22 ore nette. 39,98 euro"
+  },
   "TSF-PMI-2027-01-15-2027-01-17": {
    "title": "Spagna e sole a Palma",
    "text": "Da Treviso a Palma, Spagna, si parte venerdì 15 gennaio alle 21:10 e si torna domenica 17 gennaio alle 14:45. Weekend, 17 ore nette da godersi, 33,98 euro"
   },
-  "VRN-CTA-2027-01-15-2027-01-17": {
-   "title": "Catania e Sicilia in inverno",
-   "text": "Da Verona a Catania, Italia, si parte venerdì 15 gennaio alle 12:50 e si torna domenica 17 gennaio alle 22:30. Weekend lungo con 1 giorno di ferie, 31 ore nette, 34,00 euro"
+  "TSF-CRL-2027-01-15-2027-01-16": {
+   "title": "Cioccolato e birra in Belgio",
+   "text": "Da Treviso venerdì 15 gennaio alle 12:55 a Charleroi, Belgio, con un weekend lungo e 1 giorno di ferie. Si rientra sabato 16 gennaio alle 13:15, 8 ore nette e 31,98 euro."
   },
   "VRN-SUF-2027-01-15-2027-01-17": {
    "title": "Weekend lungo a Lamezia, con 1 giorno di ferie",
    "text": "Partenza per Lamezia venerdì 15 gennaio alle 08:05 da Verona e ritorno domenica 17 gennaio alle 22:30. Weekend lungo con 1 giorno di ferie, 36 ore nette. 35,99 euro"
   },
-  "BGY-CLJ-2027-01-15-2027-01-17": {
-   "title": "Castelli, storia e sapori romeni",
-   "text": "Si parte venerdì 15 gennaio alle 20:20 da Bergamo e si torna a casa domenica 17 gennaio alle 23:55 per un weekend a Cluj, in Romania, con 27 ore nette da godersi. Tutto questo per 41,98 euro."
+  "VRN-CAG-2027-01-15-2027-01-16": {
+   "title": "Cagliari e mare a gennaio",
+   "text": "Da Verona a Cagliari, Italia, si parte venerdì 15 gennaio alle 07:55 e si torna sabato 16 gennaio alle 16:20. Weekend lungo con 1 giorno di ferie, 17 ore nette, 42,13 euro"
+  },
+  "VRN-CTA-2027-01-15-2027-01-17": {
+   "title": "Catania e Sicilia in inverno",
+   "text": "Da Verona a Catania, Italia, si parte venerdì 15 gennaio alle 12:50 e si torna domenica 17 gennaio alle 22:30. Weekend lungo con 1 giorno di ferie, 31 ore nette, 34,00 euro"
   },
   "VRN-TIA-2027-01-15-2027-01-17": {
    "title": "Weekend lungo a Tirana, con 1 giorno di ferie",
    "text": "Da Verona si parte venerdì 15 gennaio alle 08:20 per Tirana e si torna domenica 17 gennaio alle 18:35. Weekend lungo con 1 giorno di ferie, 32 ore nette. 35,98 euro"
-  },
-  "VRN-CAG-2027-01-15-2027-01-16": {
-   "title": "Cagliari e mare a gennaio",
-   "text": "Da Verona a Cagliari, Italia, si parte venerdì 15 gennaio alle 07:55 e si torna sabato 16 gennaio alle 16:20. Weekend lungo con 1 giorno di ferie, 17 ore nette, 42,13 euro"
   },
   "VRN-CAG-2027-01-15-2027-01-17": {
    "title": "Sardegna e natura a gennaio",
@@ -286,21 +262,9 @@
    "title": "Craiova, weekend senza ferie",
    "text": "Si parte da Bergamo venerdì 15 gennaio alle 21:00 e si torna sabato 16 gennaio alle 22:05. 11 ore nette da godersi a 44,00 euro"
   },
-  "VRN-BRI-2027-01-15-2027-01-16": {
-   "title": "Puglia e mare a Bari",
-   "text": "Da Verona a Bari, Italia, si parte venerdì 15 gennaio alle 07:40 e si torna sabato 16 gennaio alle 17:10. Weekend lungo con 1 giorno di ferie, 18 ore nette, 48,85 euro"
-  },
-  "TSF-MLA-2027-01-16-2027-01-17": {
-   "title": "Spiagge e storia a Malta",
-   "text": "Per un weekend senza ferie si parte sabato 16 gennaio alle 11:00 da Treviso e si torna a casa domenica 17 gennaio alle 16:35 per visitare Malta. Si hanno 13 ore nette da godersi per 41,31 euro."
-  },
-  "VRN-TIA-2027-01-16-2027-01-17": {
-   "title": "Bellezze antiche e moderne di Tirana",
-   "text": "Tirana, in Albania, vi aspetta per un weekend senza ferie: si parte sabato 16 gennaio alle 16:20 da Verona e si torna a casa domenica 17 gennaio alle 18:35. Si hanno 10 ore nette da godersi per 37,98 euro."
-  },
-  "BGY-GDN-2027-01-16-2027-01-17": {
-   "title": "Storia e cultura polacca",
-   "text": "Per un weekend senza ferie si parte sabato 16 gennaio alle 06:10 da Bergamo e si torna a casa domenica 17 gennaio alle 17:05 per visitare Danzica, in Polonia, con 18 ore nette da godersi. Il prezzo è di 39,98 euro."
+  "BGY-CLJ-2027-01-15-2027-01-17": {
+   "title": "Castelli, storia e sapori romeni",
+   "text": "Si parte venerdì 15 gennaio alle 20:20 da Bergamo e si torna a casa domenica 17 gennaio alle 23:55 per un weekend a Cluj, in Romania, con 27 ore nette da godersi. Tutto questo per 41,98 euro."
   },
   "VRN-BHX-2027-01-16-2027-01-18": {
    "title": "Birmingham: industria e storia",
@@ -310,69 +274,69 @@
    "title": "Montagne, laghi e cultura albanese",
    "text": "Un weekend lungo a Tirana, in Albania, con 1 giorno di ferie, si parte sabato 16 gennaio alle 16:20 da Verona e si torna a casa lunedì 18 gennaio alle 22:15. Si hanno 28 ore nette da godersi per 36,98 euro."
   },
+  "VRN-TIA-2027-01-16-2027-01-17": {
+   "title": "Bellezze antiche e moderne di Tirana",
+   "text": "Tirana, in Albania, vi aspetta per un weekend senza ferie: si parte sabato 16 gennaio alle 16:20 da Verona e si torna a casa domenica 17 gennaio alle 18:35. Si hanno 10 ore nette da godersi per 37,98 euro."
+  },
+  "BGY-GDN-2027-01-16-2027-01-17": {
+   "title": "Storia e cultura polacca",
+   "text": "Per un weekend senza ferie si parte sabato 16 gennaio alle 06:10 da Bergamo e si torna a casa domenica 17 gennaio alle 17:05 per visitare Danzica, in Polonia, con 18 ore nette da godersi. Il prezzo è di 39,98 euro."
+  },
+  "TSF-MLA-2027-01-16-2027-01-17": {
+   "title": "Spiagge e storia a Malta",
+   "text": "Per un weekend senza ferie si parte sabato 16 gennaio alle 11:00 da Treviso e si torna a casa domenica 17 gennaio alle 16:35 per visitare Malta. Si hanno 13 ore nette da godersi per 41,31 euro."
+  },
   "BGY-CAG-2027-01-16-2027-01-17": {
    "title": "Sole e mare sardo",
    "text": "Un weekend senza ferie a Cagliari, si parte sabato 16 gennaio alle 06:05 da Bergamo e si torna a casa domenica 17 gennaio alle 10:30. Si hanno 13 ore nette da godersi per 45,98 euro."
-  },
-  "VRN-CTA-2027-01-17-2027-01-18": {
-   "title": "Si inizia da Catania la settimana",
-   "text": "Si parte da Verona per Catania, Italia, domenica 17 gennaio alle 12:55 e si torna lunedì 18 gennaio alle 22:40. Weekend lungo con 1 giorno di ferie, 17 ore nette. 35,99 euro"
   },
   "VRN-TIA-2027-01-22-2027-01-23": {
    "title": "Tirana, tra storia e modernità",
    "text": "Un weekend lungo a Tirana, in Albania, con 1 giorno di ferie, si parte venerdì 22 gennaio alle 08:20 da Verona e si torna a casa sabato 23 gennaio alle 15:55. Si hanno 15 ore nette per godersi la città per 39,98 euro."
   },
-  "VRN-CTA-2027-01-22-2027-01-23": {
-   "title": "Catania: mare e vulcano",
-   "text": "Weekend lungo a Catania, Italia, con 1 giorno di ferie. Si parte da Verona venerdì 22 gennaio alle 12:50 e si torna a casa sabato 23 gennaio alle 22:45, con 17 ore nette. Il prezzo è di 49,99 euro."
-  },
-  "VRN-TIA-2027-01-22-2027-01-24": {
-   "title": "Tirana: tra storia e modernità",
-   "text": "Da Verona si parte venerdì 22 gennaio alle 13:20 e si torna domenica 24 gennaio alle 22:40. Con 1 giorno di ferie si hanno 31 ore nette da godersi. Il viaggio costa 44,00 euro."
-  },
-  "VRN-TPS-2027-01-22-2027-01-24": {
-   "title": "Weekend a Trapani: mare e sapori",
-   "text": "Si parte da Verona venerdì 22 gennaio alle 12:35 e si torna domenica 24 gennaio alle 13:10. Con 1 giorno di ferie si hanno 22 ore nette da godersi. Il viaggio costa 43,98 euro."
-  },
-  "VRN-SUF-2027-01-22-2027-01-24": {
-   "title": "Castelli e mare calabrese",
-   "text": "Con 1 giorno di ferie si può fare un weekend lungo a Lamezia Terme, partendo venerdì 22 gennaio alle 08:05 da Verona e tornando a casa domenica 24 gennaio alle 22:30. Si hanno 36 ore nette per godersi la città per 41,23 euro."
-  },
-  "BGY-TIA-2027-01-22-2027-01-24": {
-   "title": "Tirana per storia e cultura",
-   "text": "Da Bergamo a Tirana, Albania, si parte venerdì 22 gennaio alle 21:00 e si torna domenica 24 gennaio alle 12:40. Weekend, 15 ore nette. 38,98 euro"
-  },
-  "VRN-CAG-2027-01-22-2027-01-23": {
-   "title": "Cagliari per un weekend invernale",
-   "text": "Da Verona a Cagliari, Italia, si parte venerdì 22 gennaio alle 07:55 e si torna sabato 23 gennaio alle 16:20. Weekend lungo con 1 giorno di ferie, 17 ore nette, 39,17 euro"
-  },
-  "BGY-CTA-2027-01-22-2027-01-23": {
-   "title": "Catania e la sua bellezza",
-   "text": "Da Bergamo a Catania, Italia, si parte venerdì 22 gennaio alle 21:00 e si torna sabato 23 gennaio alle 20:10. Weekend, 8 ore nette, 39,30 euro"
-  },
-  "BGY-WMI-2027-01-22-2027-01-24": {
-   "title": "Vita notturna e storia a Varsavia",
-   "text": "Un weekend senza ferie a Varsavia, partendo venerdì 22 gennaio alle 19:00 da Bergamo e tornando a casa domenica 24 gennaio alle 16:15. Si hanno 18 ore nette per godersi la città per 41,98 euro."
-  },
-  "VRN-CTA-2027-01-22-2027-01-24": {
-   "title": "Catania, un weekend sul vulcano",
-   "text": "Con 1 giorno di ferie, da Verona si parte venerdì 22 gennaio alle 12:50 e si ritorna domenica 24 gennaio alle 22:30. 31 ore nette e 40,37 euro"
-  },
-  "BGY-CLJ-2027-01-22-2027-01-24": {
-   "title": "Castelli medievali e vita notturna",
-   "text": "Cluj, in Romania, vi aspetta per un weekend senza ferie: si parte venerdì 22 gennaio alle 20:20 da Bergamo e si torna a casa domenica 24 gennaio alle 23:55. Si hanno 27 ore nette da godersi per 45,98 euro."
-  },
-  "VRN-SUF-2027-01-22-2027-01-23": {
-   "title": "Lamezia, mare e relax calabrese",
-   "text": "Da Verona, si parte venerdì 22 gennaio alle 08:05 si torna a casa sabato 23 gennaio alle 22:30 con 1 giorno di ferie. 22 ore nette da godersi per 41,98 euro."
+  "VRN-CAG-2027-01-22-2027-01-24": {
+   "title": "Castelli e mare in Sardegna",
+   "text": "Da Verona venerdì 22 gennaio alle 07:55 a Cagliari, Italia, con un weekend lungo e 1 giorno di ferie. Si torna domenica 24 gennaio alle 15:25, 30 ore nette e 45,84 euro."
   },
   "BGY-TIA-2027-01-22-2027-01-23": {
    "title": "Tirana in un weekend d'inverno",
    "text": "Si parte per Tirana da Bergamo venerdì 22 gennaio alle 21:45 e si torna sabato 23 gennaio alle 20:55 senza ferie. Si possono sfruttare 9 ore nette a 41,00 euro."
   },
-  "TSF-MLA-2027-01-23-2027-01-24": {
-   "title": "Spiagge e storia a Malta",
-   "text": "Per un weekend senza ferie si parte sabato 23 gennaio alle 14:40 da Treviso e si torna a casa domenica 24 gennaio alle 16:35 per visitare Malta. Si hanno 9 ore nette da godersi per 40,76 euro."
+  "VRN-TIA-2027-01-22-2027-01-24": {
+   "title": "Tirana: tra storia e modernità",
+   "text": "Da Verona si parte venerdì 22 gennaio alle 13:20 e si torna domenica 24 gennaio alle 22:40. Con 1 giorno di ferie si hanno 31 ore nette da godersi. Il viaggio costa 44,00 euro."
+  },
+  "BGY-TIA-2027-01-22-2027-01-24": {
+   "title": "Tirana per storia e cultura",
+   "text": "Da Bergamo a Tirana, Albania, si parte venerdì 22 gennaio alle 21:00 e si torna domenica 24 gennaio alle 12:40. Weekend, 15 ore nette. 38,98 euro"
+  },
+  "BGY-WMI-2027-01-22-2027-01-24": {
+   "title": "Vita notturna e storia a Varsavia",
+   "text": "Un weekend senza ferie a Varsavia, partendo venerdì 22 gennaio alle 19:00 da Bergamo e tornando a casa domenica 24 gennaio alle 16:15. Si hanno 18 ore nette per godersi la città per 41,98 euro."
+  },
+  "VRN-TPS-2027-01-22-2027-01-24": {
+   "title": "Weekend a Trapani: mare e sapori",
+   "text": "Si parte da Verona venerdì 22 gennaio alle 12:35 e si torna domenica 24 gennaio alle 13:10. Con 1 giorno di ferie si hanno 22 ore nette da godersi. Il viaggio costa 43,98 euro."
+  },
+  "VRN-CTA-2027-01-22-2027-01-23": {
+   "title": "Catania: mare e vulcano",
+   "text": "Weekend lungo a Catania, Italia, con 1 giorno di ferie. Si parte da Verona venerdì 22 gennaio alle 12:50 e si torna a casa sabato 23 gennaio alle 22:45, con 17 ore nette. Il prezzo è di 49,99 euro."
+  },
+  "VRN-CTA-2027-01-22-2027-01-24": {
+   "title": "Catania, un weekend sul vulcano",
+   "text": "Con 1 giorno di ferie, da Verona si parte venerdì 22 gennaio alle 12:50 e si ritorna domenica 24 gennaio alle 22:30. 31 ore nette e 40,37 euro"
+  },
+  "VRN-SUF-2027-01-22-2027-01-24": {
+   "title": "Castelli e mare calabrese",
+   "text": "Con 1 giorno di ferie si può fare un weekend lungo a Lamezia Terme, partendo venerdì 22 gennaio alle 08:05 da Verona e tornando a casa domenica 24 gennaio alle 22:30. Si hanno 36 ore nette per godersi la città per 41,23 euro."
+  },
+  "VRN-SUF-2027-01-22-2027-01-23": {
+   "title": "Lamezia, mare e relax calabrese",
+   "text": "Da Verona, si parte venerdì 22 gennaio alle 08:05 si torna a casa sabato 23 gennaio alle 22:30 con 1 giorno di ferie. 22 ore nette da godersi per 41,98 euro."
+  },
+  "BGY-CLJ-2027-01-22-2027-01-24": {
+   "title": "Castelli medievali e vita notturna",
+   "text": "Cluj, in Romania, vi aspetta per un weekend senza ferie: si parte venerdì 22 gennaio alle 20:20 da Bergamo e si torna a casa domenica 24 gennaio alle 23:55. Si hanno 27 ore nette da godersi per 45,98 euro."
   },
   "VRN-TIA-2027-01-23-2027-01-24": {
    "title": "Weekend in Albania con la neve",
@@ -382,6 +346,10 @@
    "title": "Tirana e i suoi misteri",
    "text": "Da Bergamo a Tirana, Albania, si parte sabato 23 gennaio alle 05:45 e si torna domenica 24 gennaio alle 12:40. Weekend, 14 ore nette, 38,98 euro"
   },
+  "TSF-MLA-2027-01-23-2027-01-24": {
+   "title": "Spiagge e storia a Malta",
+   "text": "Per un weekend senza ferie si parte sabato 23 gennaio alle 14:40 da Treviso e si torna a casa domenica 24 gennaio alle 16:35 per visitare Malta. Si hanno 9 ore nette da godersi per 40,76 euro."
+  },
   "TSF-TIA-2027-01-23-2027-01-24": {
    "title": "In Albania per un weekend",
    "text": "Da Treviso a Tirana, Albania, si parte sabato 23 gennaio alle 12:05 e si torna domenica 24 gennaio alle 21:05. Weekend, 17 ore nette, 40,98 euro"
@@ -390,17 +358,13 @@
    "title": "Danzica e il suo mare",
    "text": "Da Bergamo a Danzica, Polonia, si parte sabato 23 gennaio alle 06:10 e si torna domenica 24 gennaio alle 17:05. Weekend, 18 ore nette, 42,78 euro"
   },
-  "TSF-BUD-2027-01-23-2027-01-24": {
-   "title": "Weekend in Ungheria a Budapest",
-   "text": "Da Treviso a Budapest, Ungheria, si parte sabato 23 gennaio alle 15:20 e si torna domenica 24 gennaio alle 17:00. Weekend, 10 ore nette da godersi, 45,98 euro"
+  "BGY-CAG-2027-01-23-2027-01-24": {
+   "title": "Weekend a Cagliari in inverno",
+   "text": "Da Bergamo a Cagliari, Italia, si parte sabato 23 gennaio alle 06:05 e si torna domenica 24 gennaio alle 10:30. Weekend, 13 ore nette, 48,67 euro"
   },
   "BGY-SUF-2027-01-23-2027-01-24": {
    "title": "Lamezia: spiagge e buon cibo",
    "text": "Weekend a Lamezia, Italia, senza ferie. Si parte da Bergamo sabato 23 gennaio alle 18:50 e si torna a casa domenica 24 gennaio alle 22:20, con 11 ore nette. Il prezzo è di 47,65 euro."
-  },
-  "BGY-CAG-2027-01-23-2027-01-24": {
-   "title": "Weekend a Cagliari in inverno",
-   "text": "Da Bergamo a Cagliari, Italia, si parte sabato 23 gennaio alle 06:05 e si torna domenica 24 gennaio alle 10:30. Weekend, 13 ore nette, 48,67 euro"
   },
   "TSF-PMI-2027-01-29-2027-01-31": {
    "title": "Palma di Maiorca, weekend",
@@ -486,10 +450,6 @@
    "title": "Ponte di Carnevale tra arte e natura",
    "text": "Da Bergamo sabato 6 febbraio alle 20:50, ritorno martedì 9 febbraio alle 11:05. 28 ore nette, 49,70 euro con 2 giorni di ferie per Carnevale a scuola."
   },
-  "BGY-PSR-2027-02-06-2027-02-07": {
-   "title": "Weekend in Puglia a Pescara",
-   "text": "Da Bergamo a Pescara, Italia, si parte sabato 6 febbraio alle 12:10 e si torna domenica 7 febbraio alle 18:35. Weekend, 15 ore nette, 46,87 euro"
-  },
   "TSF-MLA-2027-02-06-2027-02-07": {
    "title": "Malta, weekend senza ferie",
    "text": "Si parte da Treviso sabato 6 febbraio alle 14:40 e si torna domenica 7 febbraio alle 16:35. 9 ore nette da godersi a 49,72 euro"
@@ -517,10 +477,6 @@
   "BGY-LUX-2027-02-06-2027-02-08": {
    "title": "Luxembourg, ponte Carnevale scuola",
    "text": "Con 1 giorno di ferie si parte da Bergamo sabato 6 febbraio alle 15:40 e si torna lunedì 8 febbraio alle 18:45. 25 ore nette da godersi a 47,62 euro"
-  },
-  "BGY-TIA-2027-02-06-2027-02-07": {
-   "title": "Weekend in Albania a Tirana",
-   "text": "Da Bergamo a Tirana, Albania, si parte sabato 6 febbraio alle 05:45 e si torna domenica 7 febbraio alle 12:40. Weekend, 14 ore nette, 48,98 euro"
   },
   "BGY-TIA-2027-02-06-2027-02-08": {
    "title": "Tirana ponte per Carnevale",
@@ -574,21 +530,9 @@
    "title": "Tirana, città di contrasti",
    "text": "Partenza venerdì 12 febbraio alle 22:05 da Verona e rientro domenica 14 febbraio alle 18:35, con 21 ore nette da godersi. Il prezzo è di 39,98 euro."
   },
-  "BGY-TIA-2027-02-12-2027-02-13": {
-   "title": "Tirana, storia e cucina albanese",
-   "text": "Da Bergamo, si parte venerdì 12 febbraio alle 21:45 si torna a casa sabato 13 febbraio alle 20:55 senza ferie. 9 ore nette da godersi per 45,00 euro."
-  },
-  "BGY-TIA-2027-02-12-2027-02-14": {
-   "title": "Tirana, storia e natura",
-   "text": "Da Bergamo si parte venerdì 12 febbraio alle 21:45 e si torna a casa domenica 14 febbraio alle 12:25, con 15 ore nette da godersi. Il prezzo è di 40,00 euro."
-  },
   "VRN-SUF-2027-02-12-2027-02-13": {
    "title": "Lamezia, sole e calabresità",
    "text": "Weekend a Lamezia, Italia, da Verona senza ferie. Si parte venerdì 12 febbraio alle 20:55 e si torna sabato 13 febbraio alle 22:30. 11 ore nette. 46,98 euro."
-  },
-  "BGY-OTP-2027-02-12-2027-02-14": {
-   "title": "Bucarest, vita notturna e cultura",
-   "text": "Partenza da Bergamo venerdì 12 febbraio alle 19:00 e rientro domenica 14 febbraio alle 15:40, con 18 ore nette da godersi. Il prezzo è di 47,34 euro."
   },
   "VRN-BRI-2027-02-12-2027-02-14": {
    "title": "Bari, sole e buon cibo",
@@ -682,46 +626,6 @@
    "title": "Zagabria: tra storia e divertimento",
    "text": "Ponte a Zagabria, Croazia, con 1 giorno di ferie per Vacanze di Pasqua (scuole). Si parte da Bergamo giovedì 25 marzo alle 20:10 e si torna a casa sabato 27 marzo alle 16:10, con 19 ore nette. Il prezzo è di 36,71 euro."
   },
-  "BGY-LUX-2027-03-28-2027-03-30": {
-   "title": "Lussemburgo, ponte di Pasqua",
-   "text": "Con 1 giorno di ferie, da Bergamo si parte domenica 28 marzo alle 06:20 e si torna a casa martedì 30 marzo alle 21:05. Lunedì dell'Angelo, 37 ore nette e 44,50 euro"
-  },
-  "BGY-TPS-2026-12-12-2026-12-14": {
-   "title": "Sole e sale in Sicilia",
-   "text": "Si parte da Bergamo sabato 12 dicembre alle 09:00 e si torna a casa lunedì 14 dicembre alle 20:10. 33 ore nette da godersi. Un weekend lungo con 1 giorno di ferie, a Trapani, Italia, per 37,24 euro."
-  },
-  "BGY-GDN-2026-12-12-2026-12-14": {
-   "title": "Storia e vento dal Baltico",
-   "text": "Da Bergamo sabato 12 dicembre alle 06:10 a Danzica, Polonia, con un weekend lungo con 1 giorno di ferie. Si rientra lunedì 14 dicembre alle 15:30. 30 ore nette e 47,48 euro."
-  },
-  "TSF-PMI-2027-01-08-2027-01-10": {
-   "title": "Sole e mare a Mallorca",
-   "text": "Si parte venerdì 8 gennaio alle 21:10 da Treviso, per un weekend a Palma di Maiorca, Spagna, senza ferie. Si torna domenica 10 gennaio alle 14:45, 17 ore nette e 43,98 euro."
-  },
-  "BGY-WAW-2027-01-08-2027-01-09": {
-   "title": "Treni e panini a Varsavia",
-   "text": "Un weekend lungo da Bergamo venerdì 8 gennaio alle 08:20, con 1 giorno di ferie, a Varsavia, Polonia. Si rientra sabato 9 gennaio alle 19:55, 18 ore nette e 49,00 euro."
-  },
-  "BGY-BHX-2027-01-09-2027-01-11": {
-   "title": "Fabriche e birre in Gran Bretagna",
-   "text": "Si parte da Bergamo sabato 9 gennaio alle 22:25 per Birmingham, Regno Unito, per un weekend lungo con 1 giorno di ferie. Si torna lunedì 11 gennaio alle 21:05, 22 ore nette e 44,31 euro."
-  },
-  "TSF-CRL-2027-01-15-2027-01-16": {
-   "title": "Cioccolato e birra in Belgio",
-   "text": "Da Treviso venerdì 15 gennaio alle 12:55 a Charleroi, Belgio, con un weekend lungo e 1 giorno di ferie. Si rientra sabato 16 gennaio alle 13:15, 8 ore nette e 31,98 euro."
-  },
-  "TSF-MLA-2027-01-15-2027-01-17": {
-   "title": "Mare e relax a Malta",
-   "text": "Si parte venerdì 15 gennaio alle 07:15 da Treviso per un weekend lungo a Malta, con 1 giorno di ferie. Si torna domenica 17 gennaio alle 16:35, 31 ore nette e 37,42 euro."
-  },
-  "VRN-CAG-2027-01-22-2027-01-24": {
-   "title": "Castelli e mare in Sardegna",
-   "text": "Da Verona venerdì 22 gennaio alle 07:55 a Cagliari, Italia, con un weekend lungo e 1 giorno di ferie. Si torna domenica 24 gennaio alle 15:25, 30 ore nette e 45,84 euro."
-  },
-  "BGY-PSR-2027-02-13-2027-02-14": {
-   "title": "Mare e relax adriatico",
-   "text": "Un weekend da Bergamo sabato 13 febbraio alle 12:10, senza ferie, a Pescara, Italia. Si torna domenica 14 febbraio alle 18:35, 15 ore nette e 40,87 euro."
-  },
   "VRN-TIA-2027-03-26-2027-03-28": {
    "title": "Sole e monti albanesi",
    "text": "Da Verona venerdì 26 marzo alle 13:20 a Tirana, Albania, per un ponte con 1 giorno di ferie. Vacanze di Pasqua (scuole). Si torna domenica 28 marzo alle 22:20, 31 ore nette e 47,00 euro."
@@ -729,6 +633,122 @@
   "VRN-TIA-2027-03-27-2027-03-28": {
    "title": "Monti e storia in Albania",
    "text": "Un weekend da Verona sabato 27 marzo alle 13:45, senza ferie, a Tirana, Albania. Si torna domenica 28 marzo alle 22:20, 16 ore nette e 47,00 euro."
+  },
+  "BGY-LUX-2027-03-28-2027-03-30": {
+   "title": "Lussemburgo, ponte di Pasqua",
+   "text": "Con 1 giorno di ferie, da Bergamo si parte domenica 28 marzo alle 06:20 e si torna a casa martedì 30 marzo alle 21:05. Lunedì dell'Angelo, 37 ore nette e 44,50 euro"
+  },
+  "TSF-WRO-2026-12-18-2026-12-20": {
+   "title": "Castelli e storia a Breslavia",
+   "text": "Si parte da Treviso venerdì 18 dicembre alle 09:40 e si torna domenica 20 dicembre alle 10:35. Weekend lungo con 1 giorno di ferie, 24 ore nette da godersi. 37,55 euro"
+  },
+  "BGY-WMI-2026-12-19-2026-12-21": {
+   "title": "Cultura e sapori a Varsavia",
+   "text": "Da Bergamo si parte sabato 19 dicembre alle 06:00 per tornare lunedì 21 dicembre alle 19:30. Weekend lungo con 1 giorno di ferie e 35 ore nette. 42,93 euro"
+  },
+  "BGY-WMI-2026-12-19-2026-12-20": {
+   "title": "Vacanze a Varsavia",
+   "text": "Si parte da Bergamo sabato 19 dicembre alle 06:00 e si torna a casa domenica 20 dicembre alle 16:15. Weekend senza ferie e 17 ore nette da godersi. 46,45 euro"
+  },
+  "BGY-BER-2027-01-09-2027-01-11": {
+   "title": "Weekend tra arte e storia a Berlino",
+   "text": "Da Bergamo si parte sabato 9 gennaio alle 06:00 e si torna lunedì 11 gennaio alle 17:00. Weekend lungo con 1 giorno di ferie, 33 ore nette. 46,98 euro"
+  },
+  "BGY-WAW-2027-01-09-2027-01-11": {
+   "title": "Weekend tra arte e storia a Varsavia",
+   "text": "Si parte da Bergamo sabato 9 gennaio alle 08:20 e si torna a casa lunedì 11 gennaio alle 19:55. Weekend lungo con 1 giorno di ferie, 32 ore nette da godersi. 49,00 euro"
+  },
+  "BGY-CAG-2027-01-10-2027-01-11": {
+   "title": "Mare e relax a Cagliari",
+   "text": "Si parte da Bergamo domenica 10 gennaio alle 07:05 e si torna a casa lunedì 11 gennaio alle 22:05. Weekend lungo con 1 giorno di ferie, 23 ore nette da godersi. 33,97 euro"
+  },
+  "BGY-KRK-2027-01-10-2027-01-11": {
+   "title": "Weekend tra arte e storia a Cracovia",
+   "text": "Si parte da Bergamo domenica 10 gennaio alle 10:30 e si torna a casa lunedì 11 gennaio alle 13:20. Weekend lungo con 1 giorno di ferie, 10 ore nette da godersi. 39,98 euro"
+  },
+  "TSF-BVA-2027-01-10-2027-01-11": {
+   "title": "Weekend romantico a Parigi",
+   "text": "Da Treviso si parte domenica 10 gennaio alle 07:50 e si torna a casa lunedì 11 gennaio alle 14:10. Weekend lungo con 1 giorno di ferie, 14 ore nette da godersi. 49,28 euro"
+  },
+  "TSF-VLC-2027-01-14-2027-01-16": {
+   "title": "Weekend tra sole e tapas a Valencia",
+   "text": "Si parte da Treviso giovedì 14 gennaio alle 21:15 e si torna a casa sabato 16 gennaio alle 20:50. Weekend lungo con 1 giorno di ferie, 23 ore nette da godersi. 36,98 euro"
+  },
+  "TSF-TIA-2027-01-14-2027-01-16": {
+   "title": "Weekend tra storia e cultura a Tirana",
+   "text": "Da Treviso si parte giovedì 14 gennaio alle 18:05 per tornare sabato 16 gennaio alle 15:35. Weekend lungo con 1 giorno di ferie, 19 ore nette da godersi. 41,98 euro"
+  },
+  "VRN-BRI-2027-01-14-2027-01-16": {
+   "title": "Weekend tra sole e mare a Bari",
+   "text": "Si parte da Verona giovedì 14 gennaio alle 18:45 e si torna a casa sabato 16 gennaio alle 17:10. Weekend lungo con 1 giorno di ferie e 21 ore nette da godersi. 49,50 euro"
+  },
+  "BGY-PMO-2027-01-15-2027-01-16": {
+   "title": "Weekend tra sole e mare a Palermo",
+   "text": "Si parte da Bergamo venerdì 15 gennaio alle 20:35 e si torna a casa sabato 16 gennaio alle 20:10. Weekend senza ferie, 9 ore nette da godersi. 29,98 euro"
+  },
+  "TSF-VIE-2027-01-15-2027-01-16": {
+   "title": "Weekend tra arte e musica a Vienna",
+   "text": "Da Treviso si parte venerdì 15 gennaio alle 08:40 per tornare sabato 16 gennaio alle 15:15. Weekend lungo con 1 giorno di ferie, 15 ore nette da godersi. 29,98 euro"
+  },
+  "TSF-TLS-2027-01-15-2027-01-17": {
+   "title": "Weekend tra storia e cultura a Tolosa",
+   "text": "Da Treviso si parte venerdì 15 gennaio alle 13:40 e si torna a casa domenica 17 gennaio alle 14:45. Weekend lungo con 1 giorno di ferie, 23 ore nette da godersi. 32,73 euro"
+  },
+  "TSF-WRO-2027-01-15-2027-01-17": {
+   "title": "Weekend tra arte e storia a Breslavia",
+   "text": "Si parte da Treviso venerdì 15 gennaio alle 09:40 e si torna a casa domenica 17 gennaio alle 10:35. Weekend lungo con 1 giorno di ferie, 24 ore nette da godersi. 38,98 euro"
+  },
+  "TSF-WMI-2027-01-15-2027-01-17": {
+   "title": "Weekend tra arte e storia a Varsavia",
+   "text": "Da Treviso si parte venerdì 15 gennaio alle 16:20 e si torna a casa domenica 17 gennaio alle 13:00. Weekend lungo con 1 giorno di ferie, 18 ore nette da godersi. 39,16 euro"
+  },
+  "VRN-BRI-2027-01-15-2027-01-18": {
+   "title": "Weekend tra sole e mare a Bari",
+   "text": "Da Verona si parte venerdì 15 gennaio alle 22:30 e si torna a casa lunedì 18 gennaio alle 13:40. Weekend lungo con 1 giorno di ferie, 30 ore nette da godersi. 46,15 euro"
+  },
+  "BGY-KRK-2027-01-16-2027-01-17": {
+   "title": "Weekend tra arte e storia a Cracovia",
+   "text": "Si parte da Bergamo sabato 16 gennaio alle 08:25 e si torna a casa domenica 17 gennaio alle 14:30. Weekend senza ferie, 14 ore nette da godersi. 37,12 euro"
+  },
+  "TSF-BUD-2027-01-16-2027-01-17": {
+   "title": "Weekend tra arte e storia a Budapest",
+   "text": "Da Treviso si parte sabato 16 gennaio alle 15:20 e si torna a casa domenica 17 gennaio alle 17:00. Weekend senza ferie, 10 ore nette da godersi. 41,83 euro"
+  },
+  "VRN-TIA-2027-01-17-2027-01-18": {
+   "title": "Weekend tra storia e cultura a Tirana",
+   "text": "Da Verona si parte domenica 17 gennaio alle 19:00 e si torna a casa lunedì 18 gennaio alle 22:15. Weekend lungo con 1 giorno di ferie, 11 ore nette da godersi. 36,98 euro"
+  },
+  "VRN-BRI-2027-01-21-2027-01-23": {
+   "title": "Weekend tra sole e mare a Bari",
+   "text": "Da Verona si parte giovedì 21 gennaio alle 18:45 e si torna a casa sabato 23 gennaio alle 17:10. Weekend lungo con 1 giorno di ferie, 21 ore nette da godersi. 45,30 euro"
+  },
+  "BGY-CRL-2027-01-22-2027-01-24": {
+   "title": "Weekend tra storia e cultura a Charleroi",
+   "text": "Da Bergamo si parte venerdì 22 gennaio alle 21:10 e si torna a casa domenica 24 gennaio alle 15:35. Weekend senza ferie, 18 ore nette da godersi. 30,98 euro"
+  },
+  "BGY-MAD-2027-01-22-2027-01-23": {
+   "title": "Weekend tra sole e tapas a Madrid",
+   "text": "Si parte da Bergamo venerdì 22 gennaio alle 19:25 e si torna a casa sabato 23 gennaio alle 00:50. Weekend senza ferie, 13 ore nette da godersi. 40,48 euro"
+  },
+  "TSF-PMI-2027-01-22-2027-01-24": {
+   "title": "Weekend tra sole e mare a Palma",
+   "text": "Da Treviso si parte venerdì 22 gennaio alle 21:10 e si torna a casa domenica 24 gennaio alle 14:45. Weekend senza ferie, 17 ore nette da godersi. 47,29 euro"
+  },
+  "VRN-PMO-2027-01-23-2027-01-24": {
+   "title": "Weekend tra sole e mare a Palermo",
+   "text": "Da Verona si parte sabato 23 gennaio alle 08:15 e si torna a casa domenica 24 gennaio alle 21:50. Weekend senza ferie, 21 ore nette da godersi. 29,98 euro"
+  },
+  "BGY-CRL-2027-01-23-2027-01-24": {
+   "title": "Weekend tra storia e cultura a Charleroi",
+   "text": "Si parte da Bergamo sabato 23 gennaio alle 08:35 e si torna a casa domenica 24 gennaio alle 15:35. Weekend senza ferie, 15 ore nette da godersi. 29,98 euro"
+  },
+  "BGY-CRV-2027-01-23-2027-01-24": {
+   "title": "Weekend tra sole e mare a Crotone",
+   "text": "Da Bergamo si parte sabato 23 gennaio alle 06:35 e si torna a casa domenica 24 gennaio alle 18:05. Weekend senza ferie, 19 ore nette da godersi. 44,98 euro"
+  },
+  "BGY-BVA-2027-01-23-2027-01-24": {
+   "title": "Weekend tra arte e moda a Parigi",
+   "text": "Si parte da Bergamo sabato 23 gennaio alle 15:20 e si torna a casa domenica 24 gennaio alle 20:55. Weekend senza ferie, 13 ore nette da godersi. 48,30 euro"
   }
  },
  "model": "Cloudflare Workers AI"
