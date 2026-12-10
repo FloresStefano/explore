@@ -10,9 +10,10 @@
     "2026-11",
     "2026-12",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
-   "last_confirmed": "2026-12-08",
+   "last_confirmed": "2026-12-10",
    "name": "Barcellona El Prat",
    "city": "Barcellona",
    "country": "Spagna",
@@ -34,7 +35,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-08",
+   "last_confirmed": "2026-12-10",
    "name": "Brindisi",
    "city": "Brindisi",
    "country": "Italia",
@@ -56,7 +57,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Birmingham",
    "city": "Birmingham",
    "country": "Regno Unito",
@@ -78,7 +79,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Bari",
    "city": "Bari",
    "country": "Italia",
@@ -100,7 +101,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Cagliari",
    "city": "Cagliari",
    "country": "Italia",
@@ -174,7 +175,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Catania",
    "city": "Catania",
    "country": "Italia",
@@ -195,7 +196,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Dublino",
    "city": "Dublino",
    "country": "Irlanda",
@@ -227,9 +228,10 @@
     "2026-12",
     "2027-01",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
-   "last_confirmed": "2026-12-07",
+   "last_confirmed": "2026-12-10",
    "name": "Londra (Gatwick)",
    "city": "Londra",
    "country": "Regno Unito",
@@ -295,7 +297,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-05",
+   "last_confirmed": "2026-12-10",
    "name": "Napoli",
    "city": "Napoli",
    "country": "Italia",
@@ -312,9 +314,10 @@
     "2026-12",
     "2027-01",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
-   "last_confirmed": "2026-12-08",
+   "last_confirmed": "2026-12-10",
    "name": "Olbia",
    "city": "Olbia",
    "country": "Italia",
@@ -348,9 +351,10 @@
     "2026-12",
     "2027-01",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Paris-Orly Airport",
    "city": "Paris (Orly, Val-de-Marne)",
    "country": "Francia",
@@ -383,10 +387,11 @@
     "2026-12",
     "2027-01",
     "2027-02",
-    "2027-03"
+    "2027-03",
+    "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Palermo",
    "city": "Palermo",
    "country": "Italia",
@@ -424,7 +429,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-06",
+   "last_confirmed": "2026-12-10",
    "name": "Londra (Stansted)",
    "city": "Londra",
    "country": "Regno Unito",
@@ -446,7 +451,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Lamezia",
    "city": "Lamezia",
    "country": "Italia",
@@ -469,7 +474,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -490,7 +495,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-09",
+   "last_confirmed": "2026-12-10",
    "name": "Trapani-Marsala",
    "city": "Trapani",
    "country": "Italia",
@@ -516,5 +521,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
