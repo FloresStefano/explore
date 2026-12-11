@@ -21,3 +21,5 @@ observed,out,ret,nights,window,price,source,selected
 2026-12-10,2027-04-09,2027-04-10,1,weekend+,112.77,ryanair,0
 2026-12-10,2027-04-09,2027-04-11,2,weekend+,122.83,ryanair,0
 2026-12-10,2027-04-09,2027-04-12,3,-,148.85,ryanair,0
+2026-12-11,2027-04-10,2027-04-11,1,weekend,68.46,ryanair,0
+2026-12-11,2027-04-10,2027-04-12,2,weekend+,94.06,ryanair,1

@@ -35,7 +35,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Brindisi",
    "city": "Brindisi",
    "country": "Italia",
@@ -57,7 +57,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Birmingham",
    "city": "Birmingham",
    "country": "Regno Unito",
@@ -79,7 +79,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Bari",
    "city": "Bari",
    "country": "Italia",
@@ -101,7 +101,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Cagliari",
    "city": "Cagliari",
    "country": "Italia",
@@ -175,7 +175,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Catania",
    "city": "Catania",
    "country": "Italia",
@@ -196,7 +196,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Dublino",
    "city": "Dublino",
    "country": "Irlanda",
@@ -317,7 +317,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Olbia",
    "city": "Olbia",
    "country": "Italia",
@@ -354,7 +354,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Paris-Orly Airport",
    "city": "Paris (Orly, Val-de-Marne)",
    "country": "Francia",
@@ -451,7 +451,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Lamezia",
    "city": "Lamezia",
    "country": "Italia",
@@ -474,7 +474,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -495,7 +495,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-10",
+   "last_confirmed": "2026-12-11",
    "name": "Trapani-Marsala",
    "city": "Trapani",
    "country": "Italia",
@@ -521,5 +521,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
