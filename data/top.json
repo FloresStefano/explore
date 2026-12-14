@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "offers": [
   {
    "origin": "TSF",
@@ -1232,55 +1232,6 @@
    }
   },
   {
-   "origin": "TSF",
-   "destination": "BUD",
-   "out_date": "2027-01-08",
-   "ret_date": "2027-01-11",
-   "nights": 3,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-01-11"
-   ],
-   "outbound": {
-    "from": "TSF",
-    "to": "BUD",
-    "flight": "FR4306",
-    "airline": "Ryanair",
-    "departure": "2027-01-08T20:30+01:00",
-    "arrival": "2027-01-08T21:50+01:00"
-   },
-   "inbound": {
-    "from": "BUD",
-    "to": "TSF",
-    "flight": "FR4305",
-    "airline": "Ryanair",
-    "departure": "2027-01-11T14:55+01:00",
-    "arrival": "2027-01-11T16:20+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 39.98,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 32.9,
-   "price_per_hour": 1.22,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-11",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-11&isReturn=true&originIata=TSF&destinationIata=BUD",
-   "city": "Budapest",
-   "country": "Ungheria",
-   "country_code": "hu",
-   "kpi": {
-    "km": 575,
-    "eur_km": 0.07,
-    "eur_h": 1.22,
-    "life": 68
-   }
-  },
-  {
    "origin": "BGY",
    "destination": "MRS",
    "out_date": "2027-02-05",
@@ -1374,59 +1325,6 @@
    "kpi": {
     "km": 508,
     "eur_km": 0.1,
-    "eur_h": 1.24,
-    "life": 72
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "KRK",
-   "out_date": "2027-01-06",
-   "ret_date": "2027-01-10",
-   "nights": 4,
-   "type": "ponte",
-   "leave_days": 2,
-   "leave_dates": [
-    "2027-01-07",
-    "2027-01-08"
-   ],
-   "holidays": [
-    "Epifania"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "KRK",
-    "flight": "FR888",
-    "airline": "Ryanair",
-    "departure": "2027-01-06T08:15+01:00",
-    "arrival": "2027-01-06T10:00+01:00"
-   },
-   "inbound": {
-    "from": "KRK",
-    "to": "BGY",
-    "flight": "FR889",
-    "airline": "Ryanair",
-    "departure": "2027-01-10T12:40+01:00",
-    "arrival": "2027-01-10T14:30+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 69.07,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 55.7,
-   "price_per_hour": 1.24,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-11",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-06&dateIn=2027-01-10&isReturn=true&originIata=BGY&destinationIata=KRK",
-   "city": "Cracovia",
-   "country": "Polonia",
-   "country_code": "pl",
-   "kpi": {
-    "km": 896,
-    "eur_km": 0.077,
     "eur_h": 1.24,
     "life": 72
    }
@@ -1834,6 +1732,104 @@
    }
   },
   {
+   "origin": "TSF",
+   "destination": "BUD",
+   "out_date": "2027-01-08",
+   "ret_date": "2027-01-11",
+   "nights": 3,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-01-11"
+   ],
+   "outbound": {
+    "from": "TSF",
+    "to": "BUD",
+    "flight": "FR4306",
+    "airline": "Ryanair",
+    "departure": "2027-01-08T20:30+01:00",
+    "arrival": "2027-01-08T21:50+01:00"
+   },
+   "inbound": {
+    "from": "BUD",
+    "to": "TSF",
+    "flight": "FR4305",
+    "airline": "Ryanair",
+    "departure": "2027-01-11T14:55+01:00",
+    "arrival": "2027-01-11T16:20+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 41.98,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 32.9,
+   "price_per_hour": 1.28,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-14",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-08&dateIn=2027-01-11&isReturn=true&originIata=TSF&destinationIata=BUD",
+   "city": "Budapest",
+   "country": "Ungheria",
+   "country_code": "hu",
+   "kpi": {
+    "km": 575,
+    "eur_km": 0.073,
+    "eur_h": 1.28,
+    "life": 68
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "SOF",
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-08",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-03-08"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "SOF",
+    "flight": "W64352",
+    "airline": "Wizz Air",
+    "departure": "2027-03-06T08:20+01:00",
+    "arrival": "2027-03-06T11:20+02:00"
+   },
+   "inbound": {
+    "from": "SOF",
+    "to": "BGY",
+    "flight": "W64389",
+    "airline": "Wizz Air",
+    "departure": "2027-03-08T20:00+02:00",
+    "arrival": "2027-03-08T21:15+01:00"
+   },
+   "airlines": [
+    "Wizz Air"
+   ],
+   "price": 44.0,
+   "currency": "EUR",
+   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
+   "useful_hours": 33.7,
+   "price_per_hour": 1.31,
+   "unmissable": false,
+   "source": "kiwi",
+   "observed_at": "2026-12-14",
+   "link": "https://kiwi.com/u/rhr3muwkdy",
+   "city": "Sofia",
+   "country": "Bulgaria",
+   "country_code": "bg",
+   "kpi": {
+    "km": 1136,
+    "eur_km": 0.039,
+    "eur_h": 1.31,
+    "life": 75
+   }
+  },
+  {
    "origin": "BGY",
    "destination": "MLA",
    "out_date": "2027-02-25",
@@ -2027,6 +2023,59 @@
     "eur_km": 0.032,
     "eur_h": 1.34,
     "life": 66
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "NAP",
+   "out_date": "2027-01-05",
+   "ret_date": "2027-01-09",
+   "nights": 4,
+   "type": "ponte",
+   "leave_days": 2,
+   "leave_dates": [
+    "2027-01-07",
+    "2027-01-08"
+   ],
+   "holidays": [
+    "Epifania"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "NAP",
+    "flight": "FR3561",
+    "airline": "Ryanair",
+    "departure": "2027-01-05T18:35+01:00",
+    "arrival": "2027-01-05T20:00+01:00"
+   },
+   "inbound": {
+    "from": "NAP",
+    "to": "BGY",
+    "flight": "FR2286",
+    "airline": "Ryanair",
+    "departure": "2027-01-09T12:20+01:00",
+    "arrival": "2027-01-09T13:45+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 60.98,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 45.3,
+   "price_per_hour": 1.35,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-14",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-05&dateIn=2027-01-09&isReturn=true&originIata=BGY&destinationIata=NAP",
+   "city": "Napoli",
+   "country": "Italia",
+   "country_code": "it",
+   "kpi": {
+    "km": 649,
+    "eur_km": 0.094,
+    "eur_h": 1.35,
+    "life": 68
    }
   },
   {
@@ -2421,60 +2470,6 @@
     "eur_km": 0.032,
     "eur_h": 1.41,
     "life": 75
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "LUX",
-   "out_date": "2027-03-28",
-   "ret_date": "2027-03-30",
-   "nights": 2,
-   "type": "ponte",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-03-30"
-   ],
-   "holidays": [
-    "Lunedì dell'Angelo",
-    "Vacanze di Pasqua (scuole)"
-   ],
-   "needs_parent_leave": true,
-   "outbound": {
-    "from": "BGY",
-    "to": "LUX",
-    "flight": "FR410",
-    "airline": "Ryanair",
-    "departure": "2027-03-28T06:20+02:00",
-    "arrival": "2027-03-28T07:40+02:00"
-   },
-   "inbound": {
-    "from": "LUX",
-    "to": "BGY",
-    "flight": "FR411",
-    "airline": "Ryanair",
-    "departure": "2027-03-30T19:50+02:00",
-    "arrival": "2027-03-30T21:05+02:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 53.3,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 37.2,
-   "price_per_hour": 1.43,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-13",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&dateIn=2027-03-30&isReturn=true&originIata=BGY&destinationIata=LUX",
-   "city": "Luxembourg",
-   "country": "Lussemburgo",
-   "country_code": "lu",
-   "kpi": {
-    "km": 511,
-    "eur_km": 0.104,
-    "eur_h": 1.43,
-    "life": 77
    }
   }
  ]
