@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "offers": [
   {
    "origin": "TSF",
@@ -724,7 +724,7 @@
    "price_per_hour": 1.0,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-12-12",
+   "observed_at": "2026-12-15",
    "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-09&dateIn=2027-01-11&isReturn=true&originIata=BGY&destinationIata=GDN",
    "city": "Danzica",
    "country": "Polonia",
@@ -881,6 +881,55 @@
     "eur_km": 0.043,
     "eur_h": 1.04,
     "life": 69
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "POZ",
+   "out_date": "2026-12-18",
+   "ret_date": "2026-12-20",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2026-12-18"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "POZ",
+    "flight": "FR3593",
+    "airline": "Ryanair",
+    "departure": "2026-12-18T08:15+01:00",
+    "arrival": "2026-12-18T10:00+01:00"
+   },
+   "inbound": {
+    "from": "POZ",
+    "to": "BGY",
+    "flight": "FR3868",
+    "airline": "Ryanair",
+    "departure": "2026-12-20T16:20+01:00",
+    "arrival": "2026-12-20T18:10+01:00"
+   },
+   "airlines": [
+    "Ryanair"
+   ],
+   "price": 33.3,
+   "currency": "EUR",
+   "fare": "base, senza bagaglio",
+   "useful_hours": 31.3,
+   "price_per_hour": 1.06,
+   "unmissable": false,
+   "source": "ryanair",
+   "observed_at": "2026-12-15",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-18&dateIn=2026-12-20&isReturn=true&originIata=BGY&destinationIata=POZ",
+   "city": "Poznań",
+   "country": "Polonia",
+   "country_code": "pl",
+   "kpi": {
+    "km": 911,
+    "eur_km": 0.037,
+    "eur_h": 1.06,
+    "life": 74
    }
   },
   {
@@ -1175,60 +1224,6 @@
     "eur_km": 0.024,
     "eur_h": 1.16,
     "life": 72
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "POZ",
-   "out_date": "2027-03-27",
-   "ret_date": "2027-03-30",
-   "nights": 3,
-   "type": "ponte",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-03-30"
-   ],
-   "holidays": [
-    "Lunedì dell'Angelo",
-    "Vacanze di Pasqua (scuole)"
-   ],
-   "needs_parent_leave": true,
-   "outbound": {
-    "from": "BGY",
-    "to": "POZ",
-    "flight": "FR3593",
-    "airline": "Ryanair",
-    "departure": "2027-03-27T12:55+01:00",
-    "arrival": "2027-03-27T14:40+01:00"
-   },
-   "inbound": {
-    "from": "POZ",
-    "to": "BGY",
-    "flight": "FR3868",
-    "airline": "Ryanair",
-    "departure": "2027-03-30T20:35+02:00",
-    "arrival": "2027-03-30T22:25+02:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 52.36,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 44.9,
-   "price_per_hour": 1.17,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-13",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-27&dateIn=2027-03-30&isReturn=true&originIata=BGY&destinationIata=POZ",
-   "city": "Poznań",
-   "country": "Polonia",
-   "country_code": "pl",
-   "kpi": {
-    "km": 911,
-    "eur_km": 0.057,
-    "eur_h": 1.17,
-    "life": 73
    }
   },
   {

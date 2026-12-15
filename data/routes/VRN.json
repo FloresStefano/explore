@@ -13,7 +13,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Barcellona El Prat",
    "city": "Barcellona",
    "country": "Spagna",
@@ -57,7 +57,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Birmingham",
    "city": "Birmingham",
    "country": "Regno Unito",
@@ -79,7 +79,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Bari",
    "city": "Bari",
    "country": "Italia",
@@ -101,7 +101,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Cagliari",
    "city": "Cagliari",
    "country": "Italia",
@@ -175,7 +175,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Catania",
    "city": "Catania",
    "country": "Italia",
@@ -196,7 +196,7 @@
     "2027-03"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Dublino",
    "city": "Dublino",
    "country": "Irlanda",
@@ -231,7 +231,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Londra (Gatwick)",
    "city": "Londra",
    "country": "Regno Unito",
@@ -318,7 +318,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Olbia",
    "city": "Olbia",
    "country": "Italia",
@@ -355,7 +355,7 @@
     "2027-03",
     "2027-04"
    ],
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Paris-Orly Airport",
    "city": "Paris (Orly, Val-de-Marne)",
    "country": "Francia",
@@ -392,7 +392,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-13",
+   "last_confirmed": "2026-12-15",
    "name": "Palermo",
    "city": "Palermo",
    "country": "Italia",
@@ -409,7 +409,7 @@
     "2026-11",
     "2027-03"
    ],
-   "last_confirmed": "2026-12-08",
+   "last_confirmed": "2026-12-15",
    "name": "Chişinău International Airport",
    "city": "Chişinău",
    "country": "Moldavia",
@@ -452,7 +452,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Lamezia",
    "city": "Lamezia",
    "country": "Italia",
@@ -475,7 +475,7 @@
     "2027-04"
    ],
    "seasonal": false,
-   "last_confirmed": "2026-12-14",
+   "last_confirmed": "2026-12-15",
    "name": "Tirana",
    "city": "Tirana",
    "country": "Albania",
@@ -522,5 +522,5 @@
   }
  },
  "ryanair_updated": "2026-11-16",
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

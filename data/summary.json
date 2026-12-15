@@ -1,12 +1,12 @@
 {
- "run_at": "2026-12-14T09:00:22+00:00",
- "generated": "2026-12-14",
- "offers": 4152,
- "destinations": 87,
- "countries": 29,
+ "run_at": "2026-12-15T15:00:02+00:00",
+ "generated": "2026-12-15",
+ "offers": 4144,
+ "destinations": 89,
+ "countries": 30,
  "by_type": {
   "weekend+": {
-   "offers": 2932,
+   "offers": 2909,
    "min_price": 29.98,
    "cheapest": {
     "from": "VRN",
@@ -25,7 +25,7 @@
    }
   },
   "weekend": {
-   "offers": 693,
+   "offers": 690,
    "min_price": 29.98,
    "cheapest": {
     "from": "VRN",
@@ -44,7 +44,7 @@
    }
   },
   "ponte": {
-   "offers": 527,
+   "offers": 545,
    "min_price": 29.98,
    "cheapest": {
     "from": "TSF",
@@ -66,15 +66,15 @@
  "top_countries": [
   {
    "country": "Albania",
-   "offers": 402,
+   "offers": 396,
    "min_price": 29.98,
    "cities": [
     "Tirana"
    ],
    "types": {
     "weekend+": 294,
-    "ponte": 52,
-    "weekend": 56
+    "weekend": 53,
+    "ponte": 49
    }
   },
   {
@@ -84,16 +84,16 @@
    "cities": [
     "Olbia",
     "Catania",
-    "Lamezia",
     "Cagliari",
+    "Lamezia",
     "Trapani",
     "Palermo",
     "Napoli",
     "Salerno "
    ],
    "types": {
-    "weekend+": 617,
-    "weekend": 135,
+    "weekend": 134,
+    "weekend+": 618,
     "ponte": 109
    }
   },
@@ -111,14 +111,14 @@
     "Newcastle"
    ],
    "types": {
-    "weekend+": 150,
-    "ponte": 31,
-    "weekend": 31
+    "weekend+": 147,
+    "ponte": 35,
+    "weekend": 30
    }
   },
   {
    "country": "Spagna",
-   "offers": 430,
+   "offers": 426,
    "min_price": 29.98,
    "cities": [
     "Palma",
@@ -133,83 +133,83 @@
    "types": {
     "weekend": 81,
     "ponte": 36,
-    "weekend+": 313
+    "weekend+": 309
    }
   },
   {
    "country": "Belgio",
-   "offers": 120,
+   "offers": 121,
    "min_price": 29.98,
    "cities": [
     "Charleroi"
    ],
    "types": {
     "weekend": 13,
-    "weekend+": 83,
-    "ponte": 24
+    "weekend+": 82,
+    "ponte": 26
    }
   },
   {
    "country": "Malta",
-   "offers": 117,
+   "offers": 118,
    "min_price": 29.98,
    "cities": [
     "Malta"
    ],
    "types": {
-    "weekend+": 81,
+    "weekend+": 82,
     "ponte": 16,
     "weekend": 20
    }
   },
   {
    "country": "Polonia",
-   "offers": 359,
+   "offers": 367,
    "min_price": 29.98,
    "cities": [
     "Varsavia",
     "Danzica",
     "Katowice",
+    "Poznań",
     "Breslavia",
     "Cracovia",
-    "Poznań",
     "Lodz"
    ],
    "types": {
-    "weekend+": 261,
-    "weekend": 52,
-    "ponte": 46
+    "weekend+": 260,
+    "weekend": 53,
+    "ponte": 54
    }
   },
   {
    "country": "Ungheria",
-   "offers": 111,
+   "offers": 109,
    "min_price": 29.98,
    "cities": [
     "Budapest"
    ],
    "types": {
-    "weekend+": 65,
-    "ponte": 18,
-    "weekend": 28
+    "weekend+": 66,
+    "ponte": 17,
+    "weekend": 26
    }
   },
   {
    "country": "Austria",
-   "offers": 82,
+   "offers": 77,
    "min_price": 29.98,
    "cities": [
     "Vienna"
    ],
    "types": {
-    "weekend+": 46,
-    "weekend": 22,
-    "ponte": 14
+    "weekend+": 44,
+    "weekend": 21,
+    "ponte": 12
    }
   },
   {
    "country": "Germania",
-   "offers": 140,
+   "offers": 144,
    "min_price": 30.44,
    "cities": [
     "Düsseldorf",
@@ -217,9 +217,9 @@
     "Berlino"
    ],
    "types": {
-    "weekend+": 88,
-    "weekend": 36,
-    "ponte": 16
+    "weekend": 37,
+    "weekend+": 87,
+    "ponte": 20
    }
   }
  ],
@@ -558,9 +558,9 @@
   }
  ],
  "airlines": {
-  "Ryanair": 3602,
-  "Wizz Air Malta": 373,
-  "Volotea": 105,
+  "Ryanair": 3596,
+  "Wizz Air Malta": 374,
+  "Volotea": 106,
   "Wizz Air": 66,
   "easyJet": 12,
   "Aeroitalia": 10,
@@ -569,15 +569,15 @@
  },
  "sources": {
   "ryanair": {
-   "calls": 77,
-   "ok": 77,
+   "calls": 70,
+   "ok": 70,
    "errors": 0
   },
   "skiplagged": {},
   "skiplagged_route": {},
   "kiwi": {
-   "calls": 150,
-   "ok": 150,
+   "calls": 102,
+   "ok": 102,
    "errors": 0
   }
  }
