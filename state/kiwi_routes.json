@@ -1,75 +1,75 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-16",
  "routes": {
   "BGY-BEG": {
-   "price": 59.0,
+   "price": 54.0,
    "airlines": [
     "Wizz Air"
    ]
   },
   "BGY-CAI": {
-   "price": 278.0,
+   "price": 282.0,
    "airlines": [
     "Air Arabia Egypt",
     "Nile Air"
    ]
   },
   "BGY-CLJ": {
-   "price": 33.0,
+   "price": 30.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "BGY-CMN": {
-   "price": 141.0,
+   "price": 152.0,
    "airlines": [
     "Air Arabia Maroc"
    ]
   },
   "BGY-CPH": {
-   "price": 79.0,
+   "price": 75.0,
    "airlines": [
     "Norwegian Air Sweden"
    ]
   },
   "BGY-CRA": {
-   "price": 40.0,
+   "price": 38.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "BGY-CTA": {
-   "price": 75.0,
+   "price": 74.0,
    "airlines": [
     "Aeroitalia"
    ]
   },
   "BGY-DXB": {
-   "price": 658.0,
+   "price": 661.0,
    "airlines": [
     "Fly Dubai"
    ]
   },
   "BGY-HEL": {
-   "price": 126.0,
+   "price": 106.0,
    "airlines": [
     "Norwegian Air Sweden"
    ]
   },
   "BGY-IAS": {
-   "price": 53.0,
+   "price": 49.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "BGY-OLB": {
-   "price": 50.0,
+   "price": 45.0,
    "airlines": [
     "Volotea"
    ]
   },
   "BGY-OSL": {
-   "price": 127.0,
+   "price": 123.0,
    "airlines": [
     "Norwegian Air Shuttle"
    ]
@@ -87,74 +87,68 @@
    ]
   },
   "BGY-SAW": {
-   "price": 148.0,
+   "price": 150.0,
    "airlines": [
     "AJet"
    ]
   },
   "BGY-SCV": {
-   "price": 50.0,
+   "price": 44.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "BGY-SHJ": {
-   "price": 509.0,
+   "price": 515.0,
    "airlines": [
     "Air Arabia"
    ]
   },
   "BGY-SOF": {
-   "price": 33.0,
+   "price": 36.0,
    "airlines": [
     "Wizz Air"
    ]
   },
   "BGY-SSH": {
-   "price": 308.0,
+   "price": 279.0,
    "airlines": [
     "Air Cairo",
     "Neos Air"
    ]
   },
   "BGY-TIA": {
-   "price": 32.0,
+   "price": 31.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "BGY-TOS": {
-   "price": 167.0,
+   "price": 166.0,
    "airlines": [
     "Norwegian Air Shuttle"
    ]
   },
   "BGY-WAW": {
-   "price": 49.0,
+   "price": 47.0,
    "airlines": [
     "Wizz Air"
    ]
   },
   "TSF-CLJ": {
-   "price": 48.0,
+   "price": 33.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "TSF-IAS": {
-   "price": 70.0,
+   "price": 64.0,
    "airlines": [
     "Wizz Air Malta"
    ]
   },
   "TSF-OTP": {
-   "price": 48.0,
-   "airlines": [
-    "Wizz Air Malta"
-   ]
-  },
-  "TSF-SCV": {
-   "price": 104.0,
+   "price": 45.0,
    "airlines": [
     "Wizz Air Malta"
    ]
@@ -166,7 +160,7 @@
    ]
   },
   "TSF-TIA": {
-   "price": 32.0,
+   "price": 31.0,
    "airlines": [
     "Wizz Air Malta"
    ]
@@ -189,27 +183,33 @@
     "Volotea"
    ]
   },
+  "VRN-BHX": {
+   "price": 206.0,
+   "airlines": [
+    "Jet2"
+   ]
+  },
   "VRN-CMN": {
-   "price": 159.0,
+   "price": 206.0,
    "airlines": [
     "Royal Air Maroc"
    ]
   },
   "VRN-CTA": {
-   "price": 44.0,
+   "price": 38.0,
    "airlines": [
     "Volotea",
     "Wizz Air Malta"
    ]
   },
   "VRN-DUB": {
-   "price": 194.0,
+   "price": 180.0,
    "airlines": [
     "Aer Lingus"
    ]
   },
   "VRN-FCO": {
-   "price": 167.0,
+   "price": 166.0,
    "airlines": [
     "ITA Airways"
    ]
@@ -217,37 +217,36 @@
   "VRN-FRA": {
    "price": 223.0,
    "airlines": [
-    "Air Dolomiti",
     "Lufthansa"
    ]
   },
   "VRN-HEL": {
-   "price": 216.0,
+   "price": 217.0,
    "airlines": [
     "Finnair"
    ]
   },
   "VRN-LGW": {
-   "price": 114.0,
+   "price": 113.0,
    "airlines": [
     "easyJet"
    ]
   },
   "VRN-MAN": {
-   "price": 178.0,
+   "price": 168.0,
    "airlines": [
     "Jet2"
    ]
   },
   "VRN-MUC": {
-   "price": 230.0,
+   "price": 229.0,
    "airlines": [
     "Air Dolomiti",
     "Lufthansa"
    ]
   },
   "VRN-OLB": {
-   "price": 50.0,
+   "price": 40.0,
    "airlines": [
     "Volotea"
    ]
@@ -265,15 +264,15 @@
    ]
   },
   "VRN-PRG": {
-   "price": 75.0,
+   "price": 103.0,
    "airlines": [
     "Volotea"
    ]
   },
   "VRN-RMF": {
-   "price": 319.0,
+   "price": 402.0,
    "airlines": [
-    "CitizenPlane",
+    "Aeroitalia",
     "Neos Air"
    ]
   },
@@ -284,13 +283,13 @@
    ]
   },
   "VRN-SSH": {
-   "price": 331.0,
+   "price": 329.0,
    "airlines": [
     "Neos Air"
    ]
   },
   "VRN-SVQ": {
-   "price": 58.0,
+   "price": 81.0,
    "airlines": [
     "Volotea"
    ]
@@ -302,7 +301,7 @@
    ]
   },
   "VRN-TLV": {
-   "price": 286.0,
+   "price": 289.0,
    "airlines": [
     "El Al Israel Airlines",
     "Israir"

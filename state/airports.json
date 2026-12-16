@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-12-16",
  "airports": {
   "AAR": {
    "code": "AAR",
@@ -201,6 +201,16 @@
    "lon": -1.74803,
    "tz": "Europe/London"
   },
+  "BIO": {
+   "code": "BIO",
+   "name": "Bilbao",
+   "city": "Bilbao",
+   "country": "Spagna",
+   "country_code": "es",
+   "lat": 43.3011,
+   "lon": -2.91061,
+   "tz": "Europe/Madrid"
+  },
   "BIQ": {
    "code": "BIQ",
    "name": "Biarritz",
@@ -227,8 +237,8 @@
    "city": "Banja Luka",
    "country": "Bosnia & Herzegovina",
    "country_code": "ba",
-   "lat": 44.4621,
-   "lon": 17.1133,
+   "lat": 44.9361,
+   "lon": 17.2992,
    "tz": "Europe/Sarajevo"
   },
   "BOH": {
