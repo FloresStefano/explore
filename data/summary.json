@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T01:28:29+00:00",
+ "run_at": "2026-12-17T23:41:45+00:00",
  "generated": "2026-12-17",
  "offers": 4180,
  "destinations": 90,
@@ -566,16 +566,12 @@
  },
  "sources": {
   "ryanair": {
-   "calls": 160,
-   "ok": 160,
-   "errors": 0
+   "calls": 0
   },
   "skiplagged": {},
   "skiplagged_route": {},
   "kiwi": {
-   "calls": 150,
-   "ok": 150,
-   "errors": 0
+   "calls": 0
   }
  }
 }
