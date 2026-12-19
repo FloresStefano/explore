@@ -1,10 +1,4 @@
 {
- "2026-11-18": {
-  "ryanair": 160,
-  "skiplagged": 60,
-  "skiplagged_route": 120,
-  "kiwi": 150
- },
  "2026-11-19": {
   "ryanair": 160,
   "skiplagged": 0,
@@ -178,5 +172,11 @@
   "skiplagged": 0,
   "skiplagged_route": 0,
   "kiwi": 121
+ },
+ "2026-12-19": {
+  "ryanair": 119,
+  "skiplagged": 0,
+  "skiplagged_route": 0,
+  "kiwi": 69
  }
 }
