@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -12,10 +12,6 @@
   ]
  },
  "marks": {
-  "2026-12-24": {
-   "kind": "scuola",
-   "name": "Vacanze di Natale (scuole)"
-  },
   "2026-12-25": {
    "kind": "festivita",
    "name": "Natale"
@@ -147,9 +143,9 @@
  },
  "bridges": [
   {
-   "out": "2026-12-24",
+   "out": "2026-12-25",
    "ret": "2026-12-27",
-   "nights": 3,
+   "nights": 2,
    "type": "ponte",
    "leave_days": 0,
    "leave_dates": [],
