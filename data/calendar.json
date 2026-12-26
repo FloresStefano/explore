@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -12,10 +12,6 @@
   ]
  },
  "marks": {
-  "2026-12-25": {
-   "kind": "festivita",
-   "name": "Natale"
-  },
   "2026-12-26": {
    "kind": "festivita",
    "name": "Santo Stefano"
@@ -139,21 +135,13 @@
   "2027-12-08": {
    "kind": "festivita",
    "name": "Immacolata"
+  },
+  "2027-12-25": {
+   "kind": "festivita",
+   "name": "Natale"
   }
  },
  "bridges": [
-  {
-   "out": "2026-12-25",
-   "ret": "2026-12-27",
-   "nights": 2,
-   "type": "ponte",
-   "leave_days": 0,
-   "leave_dates": [],
-   "holidays": [
-    "Natale"
-   ],
-   "needs_parent_leave": false
-  },
   {
    "out": "2026-12-26",
    "ret": "2026-12-28",
