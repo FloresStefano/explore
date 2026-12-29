@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -12,10 +12,6 @@
   ]
  },
  "marks": {
-  "2026-12-28": {
-   "kind": "scuola",
-   "name": "Vacanze di Natale (scuole)"
-  },
   "2026-12-29": {
    "kind": "scuola",
    "name": "Vacanze di Natale (scuole)"
