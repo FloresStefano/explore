@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "offers": [
   {
    "origin": "BGY",
@@ -595,60 +595,6 @@
   },
   {
    "origin": "BGY",
-   "destination": "TIA",
-   "out_date": "2027-03-25",
-   "ret_date": "2027-03-28",
-   "nights": 3,
-   "type": "ponte",
-   "leave_days": 2,
-   "leave_dates": [
-    "2027-03-25",
-    "2027-03-26"
-   ],
-   "holidays": [
-    "Vacanze di Pasqua (scuole)"
-   ],
-   "needs_parent_leave": true,
-   "outbound": {
-    "from": "BGY",
-    "to": "TIA",
-    "flight": "FR8355",
-    "airline": "Ryanair",
-    "departure": "2027-03-25T06:15+01:00",
-    "arrival": "2027-03-25T08:00+01:00"
-   },
-   "inbound": {
-    "from": "TIA",
-    "to": "BGY",
-    "flight": "FR8356",
-    "airline": "Ryanair",
-    "departure": "2027-03-28T19:20+02:00",
-    "arrival": "2027-03-28T21:10+02:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 51.28,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 50.3,
-   "price_per_hour": 1.02,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-23",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-25&dateIn=2027-03-28&isReturn=true&originIata=BGY&destinationIata=TIA",
-   "city": "Tirana",
-   "country": "Albania",
-   "country_code": "al",
-   "kpi": {
-    "km": 935,
-    "eur_km": 0.055,
-    "eur_h": 1.02,
-    "life": 75
-   }
-  },
-  {
-   "origin": "BGY",
    "destination": "NAP",
    "out_date": "2027-01-09",
    "ret_date": "2027-01-11",
@@ -694,6 +640,55 @@
     "eur_km": 0.062,
     "eur_h": 1.07,
     "life": 77
+   }
+  },
+  {
+   "origin": "BGY",
+   "destination": "TIA",
+   "out_date": "2027-02-19",
+   "ret_date": "2027-02-22",
+   "nights": 3,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-02-22"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "TIA",
+    "flight": "W45020",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-02-19T21:45+01:00",
+    "arrival": "2027-02-19T23:30+01:00"
+   },
+   "inbound": {
+    "from": "TIA",
+    "to": "BGY",
+    "flight": "W45019",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-02-22T19:00+01:00",
+    "arrival": "2027-02-22T20:55+01:00"
+   },
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "price": 40.0,
+   "currency": "EUR",
+   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
+   "useful_hours": 37.0,
+   "price_per_hour": 1.08,
+   "unmissable": false,
+   "source": "kiwi",
+   "observed_at": "2026-12-29",
+   "link": "https://kiwi.com/u/zjcrdyvykn",
+   "city": "Tirana",
+   "country": "Albania",
+   "country_code": "al",
+   "kpi": {
+    "km": 935,
+    "eur_km": 0.043,
+    "eur_h": 1.08,
+    "life": 69
    }
   },
   {
@@ -1256,6 +1251,55 @@
   },
   {
    "origin": "BGY",
+   "destination": "CRA",
+   "out_date": "2027-03-05",
+   "ret_date": "2027-03-08",
+   "nights": 3,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-03-08"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "CRA",
+    "flight": "W43772",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-03-05T21:00+01:00",
+    "arrival": "2027-03-05T23:55"
+   },
+   "inbound": {
+    "from": "CRA",
+    "to": "BGY",
+    "flight": "W43771",
+    "airline": "Wizz Air Malta",
+    "departure": "2027-03-08T14:30",
+    "arrival": "2027-03-08T15:40+01:00"
+   },
+   "airlines": [
+    "Wizz Air Malta"
+   ],
+   "price": 39.0,
+   "currency": "EUR",
+   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
+   "useful_hours": 32.5,
+   "price_per_hour": 1.2,
+   "unmissable": false,
+   "source": "kiwi",
+   "observed_at": "2026-12-30",
+   "link": "https://kiwi.com/u/tn3nju8ng3",
+   "city": "Craiova",
+   "country": "Romania",
+   "country_code": "ro",
+   "kpi": {
+    "km": 1124,
+    "eur_km": 0.035,
+    "eur_h": 1.2,
+    "life": 66
+   }
+  },
+  {
+   "origin": "BGY",
    "destination": "STN",
    "out_date": "2027-01-08",
    "ret_date": "2027-01-11",
@@ -1456,6 +1500,55 @@
    }
   },
   {
+   "origin": "BGY",
+   "destination": "SOF",
+   "out_date": "2027-03-06",
+   "ret_date": "2027-03-08",
+   "nights": 2,
+   "type": "weekend+",
+   "leave_days": 1,
+   "leave_dates": [
+    "2027-03-08"
+   ],
+   "outbound": {
+    "from": "BGY",
+    "to": "SOF",
+    "flight": "W64352",
+    "airline": "Wizz Air",
+    "departure": "2027-03-06T08:20+01:00",
+    "arrival": "2027-03-06T11:20+02:00"
+   },
+   "inbound": {
+    "from": "SOF",
+    "to": "BGY",
+    "flight": "W64389",
+    "airline": "Wizz Air",
+    "departure": "2027-03-08T20:00+02:00",
+    "arrival": "2027-03-08T21:15+01:00"
+   },
+   "airlines": [
+    "Wizz Air"
+   ],
+   "price": 43.0,
+   "currency": "EUR",
+   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
+   "useful_hours": 33.7,
+   "price_per_hour": 1.28,
+   "unmissable": false,
+   "source": "kiwi",
+   "observed_at": "2026-12-30",
+   "link": "https://kiwi.com/u/kh469wz7d5",
+   "city": "Sofia",
+   "country": "Bulgaria",
+   "country_code": "bg",
+   "kpi": {
+    "km": 1136,
+    "eur_km": 0.038,
+    "eur_h": 1.28,
+    "life": 75
+   }
+  },
+  {
    "origin": "VRN",
    "destination": "CTA",
    "out_date": "2027-02-19",
@@ -1604,51 +1697,51 @@
   },
   {
    "origin": "BGY",
-   "destination": "CRA",
-   "out_date": "2027-03-19",
-   "ret_date": "2027-03-22",
-   "nights": 3,
+   "destination": "OTP",
+   "out_date": "2027-03-13",
+   "ret_date": "2027-03-15",
+   "nights": 2,
    "type": "weekend+",
    "leave_days": 1,
    "leave_dates": [
-    "2027-03-22"
+    "2027-03-15"
    ],
    "outbound": {
     "from": "BGY",
-    "to": "CRA",
-    "flight": "W43772",
+    "to": "OTP",
+    "flight": "W43132",
     "airline": "Wizz Air Malta",
-    "departure": "2027-03-19T21:00+01:00",
-    "arrival": "2027-03-19T23:55"
+    "departure": "2027-03-13T08:10+01:00",
+    "arrival": "2027-03-13T11:25+02:00"
    },
    "inbound": {
-    "from": "CRA",
+    "from": "OTP",
     "to": "BGY",
-    "flight": "W43771",
+    "flight": "W43135",
     "airline": "Wizz Air Malta",
-    "departure": "2027-03-22T14:30",
-    "arrival": "2027-03-22T15:40+01:00"
+    "departure": "2027-03-15T19:30+02:00",
+    "arrival": "2027-03-15T21:00+01:00"
    },
    "airlines": [
     "Wizz Air Malta"
    ],
-   "price": 43.0,
+   "price": 44.0,
    "currency": "EUR",
    "fare": "tariffa minima Kiwi.com, prezzo indicativo",
-   "useful_hours": 32.5,
-   "price_per_hour": 1.32,
+   "useful_hours": 33.1,
+   "price_per_hour": 1.33,
    "unmissable": false,
    "source": "kiwi",
-   "observed_at": "2026-12-23",
-   "link": "https://kiwi.com/u/f3w3cdj9fv",
-   "city": "Craiova",
+   "observed_at": "2026-12-30",
+   "link": "https://kiwi.com/u/czt76w6j94",
+   "city": "Bucarest",
    "country": "Romania",
    "country_code": "ro",
    "kpi": {
-    "km": 1124,
-    "eur_km": 0.038,
-    "eur_h": 1.32,
-    "life": 66
+    "km": 1290,
+    "eur_km": 0.034,
+    "eur_h": 1.33,
+    "life": 75
    }
   },
   {
@@ -1752,55 +1845,6 @@
     "eur_km": 0.028,
     "eur_h": 1.34,
     "life": 71
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "SOF",
-   "out_date": "2027-02-27",
-   "ret_date": "2027-03-01",
-   "nights": 2,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-03-01"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "SOF",
-    "flight": "W64352",
-    "airline": "Wizz Air",
-    "departure": "2027-02-27T08:20+01:00",
-    "arrival": "2027-02-27T11:20+02:00"
-   },
-   "inbound": {
-    "from": "SOF",
-    "to": "BGY",
-    "flight": "W64389",
-    "airline": "Wizz Air",
-    "departure": "2027-03-01T20:00+02:00",
-    "arrival": "2027-03-01T21:15+01:00"
-   },
-   "airlines": [
-    "Wizz Air"
-   ],
-   "price": 45.0,
-   "currency": "EUR",
-   "fare": "tariffa minima Kiwi.com, prezzo indicativo",
-   "useful_hours": 33.7,
-   "price_per_hour": 1.34,
-   "unmissable": false,
-   "source": "kiwi",
-   "observed_at": "2026-12-22",
-   "link": "https://kiwi.com/u/ruzpzxtymj",
-   "city": "Sofia",
-   "country": "Bulgaria",
-   "country_code": "bg",
-   "kpi": {
-    "km": 1136,
-    "eur_km": 0.04,
-    "eur_h": 1.34,
-    "life": 75
    }
   },
   {
@@ -2109,51 +2153,56 @@
   },
   {
    "origin": "BGY",
-   "destination": "OTP",
-   "out_date": "2027-02-04",
-   "ret_date": "2027-02-07",
+   "destination": "KTW",
+   "out_date": "2027-04-29",
+   "ret_date": "2027-05-02",
    "nights": 3,
-   "type": "weekend+",
-   "leave_days": 1,
+   "type": "ponte",
+   "leave_days": 2,
    "leave_dates": [
-    "2027-02-05"
+    "2027-04-29",
+    "2027-04-30"
    ],
+   "holidays": [
+    "Ponte del Primo maggio (scuole)"
+   ],
+   "needs_parent_leave": true,
    "outbound": {
     "from": "BGY",
-    "to": "OTP",
-    "flight": "FR259",
+    "to": "KTW",
+    "flight": "FR3408",
     "airline": "Ryanair",
-    "departure": "2027-02-04T18:35+01:00",
-    "arrival": "2027-02-04T21:45+02:00"
+    "departure": "2027-04-29T14:40+02:00",
+    "arrival": "2027-04-29T16:25+02:00"
    },
    "inbound": {
-    "from": "OTP",
+    "from": "KTW",
     "to": "BGY",
-    "flight": "FR260",
+    "flight": "FR3412",
     "airline": "Ryanair",
-    "departure": "2027-02-07T10:40+02:00",
-    "arrival": "2027-02-07T12:00+01:00"
+    "departure": "2027-05-02T22:05+02:00",
+    "arrival": "2027-05-02T23:50+02:00"
    },
    "airlines": [
     "Ryanair"
    ],
-   "price": 41.24,
+   "price": 64.98,
    "currency": "EUR",
    "fare": "base, senza bagaglio",
-   "useful_hours": 28.7,
-   "price_per_hour": 1.44,
+   "useful_hours": 44.7,
+   "price_per_hour": 1.45,
    "unmissable": false,
    "source": "ryanair",
-   "observed_at": "2026-12-24",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-04&dateIn=2027-02-07&isReturn=true&originIata=BGY&destinationIata=OTP",
-   "city": "Bucarest",
-   "country": "Romania",
-   "country_code": "ro",
+   "observed_at": "2026-12-30",
+   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-29&dateIn=2027-05-02&isReturn=true&originIata=BGY&destinationIata=KTW",
+   "city": "Katowice",
+   "country": "Polonia",
+   "country_code": "pl",
    "kpi": {
-    "km": 1290,
-    "eur_km": 0.032,
-    "eur_h": 1.44,
-    "life": 66
+    "km": 876,
+    "eur_km": 0.074,
+    "eur_h": 1.45,
+    "life": 73
    }
   },
   {
@@ -2350,55 +2399,6 @@
     "eur_km": 0.051,
     "eur_h": 1.51,
     "life": 69
-   }
-  },
-  {
-   "origin": "BGY",
-   "destination": "ALC",
-   "out_date": "2027-01-28",
-   "ret_date": "2027-01-31",
-   "nights": 3,
-   "type": "weekend+",
-   "leave_days": 1,
-   "leave_dates": [
-    "2027-01-29"
-   ],
-   "outbound": {
-    "from": "BGY",
-    "to": "ALC",
-    "flight": "FR219",
-    "airline": "Ryanair",
-    "departure": "2027-01-28T20:25+01:00",
-    "arrival": "2027-01-28T22:35+01:00"
-   },
-   "inbound": {
-    "from": "ALC",
-    "to": "BGY",
-    "flight": "FR218",
-    "airline": "Ryanair",
-    "departure": "2027-01-31T21:55+01:00",
-    "arrival": "2027-01-31T23:59+01:00"
-   },
-   "airlines": [
-    "Ryanair"
-   ],
-   "price": 61.98,
-   "currency": "EUR",
-   "fare": "base, senza bagaglio",
-   "useful_hours": 39.9,
-   "price_per_hour": 1.55,
-   "unmissable": false,
-   "source": "ryanair",
-   "observed_at": "2026-12-23",
-   "link": "https://www.ryanair.com/it/it/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-01-31&isReturn=true&originIata=BGY&destinationIata=ALC",
-   "city": "Alicante",
-   "country": "Spagna",
-   "country_code": "es",
-   "kpi": {
-    "km": 1179,
-    "eur_km": 0.053,
-    "eur_h": 1.55,
-    "life": 71
    }
   },
   {
