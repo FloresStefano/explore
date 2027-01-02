@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "context": {
   "comune": "Verona",
   "region": "veneto",
@@ -12,10 +12,6 @@
   ]
  },
  "marks": {
-  "2027-01-01": {
-   "kind": "festivita",
-   "name": "Capodanno"
-  },
   "2027-01-02": {
    "kind": "scuola",
    "name": "Vacanze di Natale (scuole)"
@@ -119,21 +115,13 @@
   "2027-12-26": {
    "kind": "festivita",
    "name": "Santo Stefano"
+  },
+  "2028-01-01": {
+   "kind": "festivita",
+   "name": "Capodanno"
   }
  },
  "bridges": [
-  {
-   "out": "2027-01-01",
-   "ret": "2027-01-03",
-   "nights": 2,
-   "type": "ponte",
-   "leave_days": 0,
-   "leave_dates": [],
-   "holidays": [
-    "Capodanno"
-   ],
-   "needs_parent_leave": false
-  },
   {
    "out": "2027-01-02",
    "ret": "2027-01-04",

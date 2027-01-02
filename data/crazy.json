@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "version": 3,
  "items": {
   "BGY-LPL-2027-01-08-2027-01-10": {
@@ -170,6 +170,10 @@
    "title": "Weekend lungo: Varsavia, storia e cultura",
    "text": "Weekend lungo con 1 giorno di ferie a Varsavia, Polonia, dall'aeroporto di Treviso domenica 17 gennaio alle 13:25, si torna a casa lunedì 18 gennaio alle 14:45, con 9 ore nette, a 40,21 euro."
   },
+  "TSF-TIA-2027-01-17-2027-01-18": {
+   "title": "Albania: una fuga veloce",
+   "text": "Si parte domenica 17 gennaio alle 10:50 da Treviso per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 18 gennaio alle 13:05. Si hanno 10 ore nette da godersi. Il volo costa 36,98 euro."
+  },
   "BGY-NAP-2027-01-17-2027-01-18": {
    "title": "Weekend lungo a Napoli da Bergamo",
    "text": "Si parte domenica 17 gennaio alle 05:55 e si torna lunedì 18 gennaio alle 13:40, con 16 ore nette da godersi. 44,35 euro per un weekend lungo con 1 giorno di ferie."
@@ -186,17 +190,41 @@
    "title": "Charleroi tra storia e cultura",
    "text": "Con 1 giorno di ferie, si parte domenica 17 gennaio alle 09:20 e si torna a casa lunedì 18 gennaio alle 11:55 da Treviso. 11 ore nette da godersi. 37,63 euro."
   },
+  "BGY-CTA-2027-01-17-2027-01-18": {
+   "title": "Sicilia: mare, arte e relax",
+   "text": "Da Bergamo domenica 17 gennaio alle 06:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 18 gennaio alle 20:15. Si hanno 22 ore nette da godersi. Il volo costa 49,34 euro."
+  },
   "TSF-TIA-2027-01-21-2027-01-23": {
    "title": "Tirana: cultura e divertimento",
    "text": "Si vola da Treviso a Tirana giovedì 21 gennaio alle 18:05 e si torna sabato 23 gennaio alle 15:35. 19 ore nette in viaggio in Albania con 1 giorno di ferie."
+  },
+  "BGY-TIA-2027-01-21-2027-01-23": {
+   "title": "Albania: città storica da vivere",
+   "text": "Da Bergamo giovedì 21 gennaio alle 20:45 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 19:55. Si hanno 22 ore nette da godersi. Il volo costa 37,76 euro."
   },
   "TSF-CRL-2027-01-21-2027-01-23": {
    "title": "Charleroi, un weekend lungo di castelli",
    "text": "Da Treviso si vola a Charleroi con 1 giorno di ferie: si parte giovedì 21 gennaio alle 20:10 e si torna a casa sabato 23 gennaio alle 19:30. 22 ore nette da godersi per 29,98 euro."
   },
+  "BGY-MAD-2027-01-21-2027-01-23": {
+   "title": "Madrid: cultura e tapas",
+   "text": "Da Bergamo giovedì 21 gennaio alle 19:25 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 00:50. Si hanno 27 ore nette da godersi. Il volo costa 47,86 euro."
+  },
   "BGY-REG-2027-01-21-2027-01-23": {
    "title": "Weekend lungo a Reggio Calabria da Bergamo",
    "text": "Si parte giovedì 21 gennaio alle 21:55 e si torna a casa sabato 23 gennaio alle 12:35, con 15 ore nette da godersi. 47,98 euro per un weekend lungo con 1 giorno di ferie."
+  },
+  "BGY-TIA-2027-01-21-2027-01-24": {
+   "title": "Albania: natura e avventura",
+   "text": "Da Bergamo giovedì 21 gennaio alle 20:45 per un weekend lungo con 1 giorno di ferie e si torna a casa domenica 24 gennaio alle 12:40. Si hanno 29 ore nette da godersi. Il volo costa 49,98 euro."
+  },
+  "TSF-MLA-2027-01-22-2027-01-23": {
+   "title": "Malta: sole e spiagge",
+   "text": "Da Treviso venerdì 22 gennaio alle 07:15 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 13:45. Si hanno 14 ore nette da godersi. Il volo costa 31,98 euro."
+  },
+  "BGY-CTA-2027-01-22-2027-01-23": {
+   "title": "Sicilia: vulcani e mare",
+   "text": "Da Bergamo venerdì 22 gennaio alle 06:00 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 20:10. Si hanno 22 ore nette da godersi. Il volo costa 34,00 euro."
   },
   "TSF-MLA-2027-01-22-2027-01-24": {
    "title": "Weekend a Malta, mare e sole",
@@ -234,6 +262,10 @@
    "title": "Castelli e mare calabrese",
    "text": "Con 1 giorno di ferie si può fare un weekend lungo a Lamezia Terme, partendo venerdì 22 gennaio alle 08:05 da Verona e tornando a casa domenica 24 gennaio alle 22:30. Si hanno 36 ore nette per godersi la città per 41,23 euro."
   },
+  "BGY-WMI-2027-01-22-2027-01-24": {
+   "title": "Varsavia: storia e modernità",
+   "text": "Da Bergamo venerdì 22 gennaio alle 19:00 si parte per un weekend senza ferie e si torna a casa domenica 24 gennaio alle 16:15. Si hanno 18 ore nette da godersi. Il volo costa 48,42 euro."
+  },
   "VRN-TIA-2027-01-23-2027-01-25": {
    "title": "Tirana, un viaggio speciale",
    "text": "Da Verona, si parte sabato 23 gennaio alle 16:20 e si torna a casa lunedì 25 gennaio alle 22:15, con 28 ore nette da godersi e un weekend lungo con 1 giorno di ferie. Prezzo: 29,98 euro."
@@ -258,9 +290,17 @@
    "title": "Weekend lungo a Tirana da Treviso",
    "text": "Si parte sabato 23 gennaio alle 12:05 e si torna a casa lunedì 25 gennaio alle 13:05, con 23 ore nette da godersi. 40,98 euro per un weekend lungo con 1 giorno di ferie."
   },
+  "TSF-VIE-2027-01-23-2027-01-25": {
+   "title": "Vienna: castelli e musica",
+   "text": "Da Treviso sabato 23 gennaio alle 15:40 si parte per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 25 gennaio alle 11:30. Si hanno 18 ore nette da godersi. Il volo costa 42,98 euro."
+  },
   "VRN-TIA-2027-01-23-2027-01-24": {
    "title": "Weekend in Albania con la neve",
    "text": "Da Verona si vola a Tirana sabato 23 gennaio alle 13:45 e si torna domenica 24 gennaio alle 22:40 senza ferie. Si avranno 17 ore nette a 40,00 euro."
+  },
+  "TSF-BVA-2027-01-23-2027-01-25": {
+   "title": "Parigi: amore e fashion",
+   "text": "Da Treviso sabato 23 gennaio alle 20:00 si parte per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 25 gennaio alle 14:10. Si hanno 17 ore nette da godersi. Il volo costa 45,98 euro."
   },
   "TSF-CRL-2027-01-23-2027-01-25": {
    "title": "Weekend lungo a Charleroi da Treviso",
@@ -434,6 +474,10 @@
    "title": "Weekend a Tirana da Treviso",
    "text": "Si parte sabato 13 febbraio alle 18:10 e si torna a casa domenica 14 febbraio alle 21:05, con 11 ore nette da godersi. 42,48 euro per un weekend senza ferie."
   },
+  "VRN-CTA-2027-02-13-2027-02-15": {
+   "title": "Sicilia: vulcano e mare",
+   "text": "Da Verona sabato 13 febbraio alle 08:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 15 febbraio alle 12:25. Si hanno 26 ore nette da godersi. Il volo costa 47,00 euro."
+  },
   "TSF-MLA-2027-02-13-2027-02-14": {
    "title": "Malta, storia e spiagge cristalline",
    "text": "Da Treviso sabato 13 febbraio alle 11:00 per Malta. Si torna a casa domenica 14 febbraio alle 16:35, con 13 ore nette."
@@ -446,37 +490,17 @@
    "title": "Pescara, mare e montagna",
    "text": "Sabato 13 febbraio si parte da Bergamo alle 12:10 e si torna a casa domenica 14 febbraio alle 18:35. 15 ore nette in un weekend senza ferie per 39,98 euro."
   },
-  "VRN-TIA-2027-02-20-2027-02-21": {
-   "title": "Weekend in Albania da Verona",
-   "text": "Si parte per Tirana da Verona sabato 20 febbraio alle 16:20 e si torna domenica 21 febbraio alle 18:35 senza ferie. Avrete 10 ore nette a 46,53 euro."
-  },
-  "VRN-CAG-2027-02-20-2027-02-21": {
-   "title": "Cagliari, mare e sole",
-   "text": "Sabato 20 febbraio si parte da Verona alle 08:00 e si torna a casa domenica 21 febbraio alle 15:25. 16 ore nette in un weekend senza ferie per 35,99 euro."
+  "VRN-TIA-2027-02-14-2027-02-15": {
+   "title": "Albania: una fuga veloce",
+   "text": "Da Verona domenica 14 febbraio alle 19:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 15 febbraio alle 22:15. Si hanno 11 ore nette da godersi. Il volo costa 44,98 euro."
   },
   "BGY-SUF-2027-02-20-2027-02-21": {
    "title": "Lamezia: sole e mare",
    "text": "Partenza da Bergamo per Lamezia Terme sabato 20 febbraio alle 08:30 e ritorno domenica 21 febbraio alle 22:20. 22 ore nette da godersi in Calabria."
   },
-  "BGY-CRV-2027-02-20-2027-02-21": {
-   "title": "Crotone: mare e relax",
-   "text": "Si vola da Bergamo a Crotone sabato 20 febbraio alle 06:35 e si torna domenica 21 febbraio alle 18:05. 19 ore nette in Calabria."
-  },
   "BGY-PSR-2027-02-20-2027-02-21": {
    "title": "Pescara: mare e divertimento",
    "text": "Da Bergamo a Pescara si parte sabato 20 febbraio alle 12:10 e si torna domenica 21 febbraio alle 18:35. 15 ore nette in Abruzzo."
-  },
-  "BGY-WRO-2027-02-20-2027-02-21": {
-   "title": "Polonia: castelli e tradizioni",
-   "text": "Partenza da Bergamo per Breslavia sabato 20 febbraio alle 08:35 e ritorno domenica 21 febbraio alle 13:05. 12 ore nette in Polonia."
-  },
-  "BGY-CLJ-2027-02-26-2027-02-27": {
-   "title": "Cluj: cultura e storia",
-   "text": "Da Bergamo si parte per Cluj venerdì 26 febbraio alle 20:20 e si torna sabato 27 febbraio alle 23:45. 13 ore nette in Romania."
-  },
-  "BGY-CLJ-2027-02-26-2027-02-28": {
-   "title": "Cluj: cultura e storia",
-   "text": "Si vola da Bergamo a Cluj venerdì 26 febbraio alle 20:20 e si torna domenica 28 febbraio alle 23:55. 27 ore nette in Romania."
   },
   "BGY-TIA-2027-02-26-2027-02-28": {
    "title": "Weekend a Tirana in Albania",
@@ -490,25 +514,33 @@
    "title": "Romania: castelli e miti",
    "text": "Si parte venerdì 26 febbraio alle 21:00 e si torna a casa domenica 28 febbraio alle 20:10 da Bergamo per un weekend senza ferie a Craiova, in Romania, con 23 ore nette da godersi. Si vola a 48,00 euro."
   },
+  "BGY-PSR-2027-02-27-2027-02-28": {
+   "title": "Pescara: mare e divertimenti",
+   "text": "Da Bergamo sabato 27 febbraio alle 12:10, viaggio in Albania per un weekend senza ferie. Si ritorna domenica 28 febbraio alle 18:35, con 15 ore nette da godersi. Il prezzo è di 37,20 euro."
+  },
   "BGY-TIA-2027-02-27-2027-02-28": {
    "title": "Tirana: sapori e mare",
    "text": "Da Bergamo, sabato 27 febbraio alle 05:45, volo a Tirana, Albania, per un weekend senza ferie. Si ritorna domenica 28 febbraio alle 12:40 con 14 ore nette a disposizione. Il prezzo è di 33,98 euro."
   },
-  "BGY-CRV-2027-02-27-2027-02-28": {
-   "title": "Crotone: spiagge e relax",
-   "text": "Il sabato 27 febbraio alle 06:35 si vola da Bergamo a Crotone per un weekend senza ferie. Si torna domenica 28 febbraio alle 18:05 con 19 ore nette da trascorrere. Il volo costa 36,42 euro."
-  },
-  "BGY-PSR-2027-02-27-2027-02-28": {
-   "title": "Pescara: mare e divertimenti",
-   "text": "Da Bergamo sabato 27 febbraio alle 12:10, viaggio in Albania per un weekend senza ferie. Si ritorna domenica 28 febbraio alle 18:35, con 15 ore nette da godersi. Il prezzo è di 37,20 euro."
+  "TSF-TIA-2027-02-27-2027-02-28": {
+   "title": "Tirana, Albania: tra mare e storia",
+   "text": "Esplora Tirana e i suoi dintorni, partendo da Treviso sabato 27 febbraio alle 09:10 e tornando domenica 28 febbraio alle 18:15. 17 ore nette da godersi. 45,00 euro per un weekend senza ferie."
   },
   "BGY-WRO-2027-02-27-2027-02-28": {
    "title": "Breslavia: storia e cultura",
    "text": "Domenica 28 febbraio alle 13:05 si torna a casa da Breslavia in Polonia, per un weekend senza ferie. Si parte sabato 27 febbraio alle 08:35 da Bergamo e si hanno 12 ore nette a disposizione. Il prezzo è di 42,73 euro."
   },
-  "TSF-TIA-2027-02-27-2027-02-28": {
-   "title": "Tirana, Albania: tra mare e storia",
-   "text": "Esplora Tirana e i suoi dintorni, partendo da Treviso sabato 27 febbraio alle 09:10 e tornando domenica 28 febbraio alle 18:15. 17 ore nette da godersi. 45,00 euro per un weekend senza ferie."
+  "BGY-CRA-2027-03-05-2027-03-07": {
+   "title": "Romania: natura e cultura",
+   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa domenica 7 marzo alle 20:10. Si hanno 23 ore nette da godersi. Il volo costa 36,00 euro."
+  },
+  "BGY-CRA-2027-03-05-2027-03-06": {
+   "title": "Romania: una fuga veloce",
+   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa sabato 6 marzo alle 22:05. Si hanno 11 ore nette da godersi. Il volo costa 39,00 euro."
+  },
+  "BGY-TIA-2027-03-05-2027-03-07": {
+   "title": "Albania: natura e avventura",
+   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa domenica 7 marzo alle 12:40. Si hanno 15 ore nette da godersi. Il volo costa 48,24 euro."
   },
   "TSF-TIA-2027-03-06-2027-03-07": {
    "title": "Tirana, un viaggio breve e intenso",
@@ -517,6 +549,14 @@
   "VRN-TIA-2027-03-13-2027-03-14": {
    "title": "Tirana, nel cuore dell'Albania",
    "text": "Si parte da Verona sabato 13 marzo alle 18:25 e si torna a casa domenica 14 marzo alle 22:40. Weekend senza ferie, con 12 ore nette da godersi. Il tutto a 43,00 euro."
+  },
+  "TSF-TIA-2027-03-19-2027-03-21": {
+   "title": "Albania: fuga veloce",
+   "text": "Da Treviso venerdì 19 marzo alle 18:50 per un weekend senza ferie e si torna a casa domenica 21 marzo alle 18:15. Si hanno 21 ore nette da godersi. Il volo costa 46,00 euro."
+  },
+  "VRN-TIA-2027-03-20-2027-03-21": {
+   "title": "Albania: cultura e tradizione",
+   "text": "Da Verona sabato 20 marzo alle 13:45 per un weekend senza ferie e si torna a casa domenica 21 marzo alle 14:25. Si hanno 8 ore nette da godersi. Il volo costa 46,00 euro."
   },
   "TSF-OTP-2027-03-20-2027-03-21": {
    "title": "Bucarest: cultura e divertimento",
@@ -538,86 +578,6 @@
    "title": "Poznań, Polonia: tra castelli e colori",
    "text": "Poznań ti aspetta: si parte da Bergamo giovedì 25 marzo alle 19:50 per rientrare a casa domenica 28 marzo alle 21:10. 37 ore nette da sfruttare. Ponte con 1 giorno di ferie per le Vacanze di Pasqua. 49,60 euro."
   },
-  "TSF-TIA-2027-01-17-2027-01-18": {
-   "title": "Albania: una fuga veloce",
-   "text": "Si parte domenica 17 gennaio alle 10:50 da Treviso per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 18 gennaio alle 13:05. Si hanno 10 ore nette da godersi. Il volo costa 36,98 euro."
-  },
-  "BGY-CTA-2027-01-17-2027-01-18": {
-   "title": "Sicilia: mare, arte e relax",
-   "text": "Da Bergamo domenica 17 gennaio alle 06:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 18 gennaio alle 20:15. Si hanno 22 ore nette da godersi. Il volo costa 49,34 euro."
-  },
-  "BGY-TIA-2027-01-21-2027-01-23": {
-   "title": "Albania: città storica da vivere",
-   "text": "Da Bergamo giovedì 21 gennaio alle 20:45 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 19:55. Si hanno 22 ore nette da godersi. Il volo costa 37,76 euro."
-  },
-  "BGY-MAD-2027-01-21-2027-01-23": {
-   "title": "Madrid: cultura e tapas",
-   "text": "Da Bergamo giovedì 21 gennaio alle 19:25 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 00:50. Si hanno 27 ore nette da godersi. Il volo costa 47,86 euro."
-  },
-  "BGY-TIA-2027-01-21-2027-01-24": {
-   "title": "Albania: natura e avventura",
-   "text": "Da Bergamo giovedì 21 gennaio alle 20:45 per un weekend lungo con 1 giorno di ferie e si torna a casa domenica 24 gennaio alle 12:40. Si hanno 29 ore nette da godersi. Il volo costa 49,98 euro."
-  },
-  "TSF-MLA-2027-01-22-2027-01-23": {
-   "title": "Malta: sole e spiagge",
-   "text": "Da Treviso venerdì 22 gennaio alle 07:15 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 13:45. Si hanno 14 ore nette da godersi. Il volo costa 31,98 euro."
-  },
-  "BGY-CTA-2027-01-22-2027-01-23": {
-   "title": "Sicilia: vulcani e mare",
-   "text": "Da Bergamo venerdì 22 gennaio alle 06:00 per un weekend lungo con 1 giorno di ferie e si torna a casa sabato 23 gennaio alle 20:10. Si hanno 22 ore nette da godersi. Il volo costa 34,00 euro."
-  },
-  "BGY-WMI-2027-01-22-2027-01-24": {
-   "title": "Varsavia: storia e modernità",
-   "text": "Da Bergamo venerdì 22 gennaio alle 19:00 si parte per un weekend senza ferie e si torna a casa domenica 24 gennaio alle 16:15. Si hanno 18 ore nette da godersi. Il volo costa 48,42 euro."
-  },
-  "TSF-VIE-2027-01-23-2027-01-25": {
-   "title": "Vienna: castelli e musica",
-   "text": "Da Treviso sabato 23 gennaio alle 15:40 si parte per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 25 gennaio alle 11:30. Si hanno 18 ore nette da godersi. Il volo costa 42,98 euro."
-  },
-  "TSF-BVA-2027-01-23-2027-01-25": {
-   "title": "Parigi: amore e fashion",
-   "text": "Da Treviso sabato 23 gennaio alle 20:00 si parte per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 25 gennaio alle 14:10. Si hanno 17 ore nette da godersi. Il volo costa 45,98 euro."
-  },
-  "VRN-CTA-2027-02-13-2027-02-15": {
-   "title": "Sicilia: vulcano e mare",
-   "text": "Da Verona sabato 13 febbraio alle 08:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 15 febbraio alle 12:25. Si hanno 26 ore nette da godersi. Il volo costa 47,00 euro."
-  },
-  "VRN-TIA-2027-02-14-2027-02-15": {
-   "title": "Albania: una fuga veloce",
-   "text": "Da Verona domenica 14 febbraio alle 19:00 per un weekend lungo con 1 giorno di ferie e si torna a casa lunedì 15 febbraio alle 22:15. Si hanno 11 ore nette da godersi. Il volo costa 44,98 euro."
-  },
-  "BGY-CRA-2027-03-05-2027-03-07": {
-   "title": "Romania: natura e cultura",
-   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa domenica 7 marzo alle 20:10. Si hanno 23 ore nette da godersi. Il volo costa 36,00 euro."
-  },
-  "BGY-CRA-2027-03-05-2027-03-06": {
-   "title": "Romania: una fuga veloce",
-   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa sabato 6 marzo alle 22:05. Si hanno 11 ore nette da godersi. Il volo costa 39,00 euro."
-  },
-  "BGY-CLJ-2027-03-05-2027-03-06": {
-   "title": "Cluj: natura e cultura",
-   "text": "Da Bergamo venerdì 5 marzo alle 20:20 per un weekend senza ferie e si torna a casa sabato 6 marzo alle 23:45. Si hanno 13 ore nette da godersi. Il volo costa 42,08 euro."
-  },
-  "BGY-CLJ-2027-03-05-2027-03-07": {
-   "title": "Cluj: natura e cultura",
-   "text": "Da Bergamo venerdì 5 marzo alle 20:20 per un weekend senza ferie e si torna a casa domenica 7 marzo alle 23:55. Si hanno 27 ore nette da godersi. Il volo costa 42,08 euro."
-  },
-  "BGY-TIA-2027-03-05-2027-03-07": {
-   "title": "Albania: natura e avventura",
-   "text": "Da Bergamo venerdì 5 marzo alle 21:00 per un weekend senza ferie e si torna a casa domenica 7 marzo alle 12:40. Si hanno 15 ore nette da godersi. Il volo costa 48,24 euro."
-  },
-  "BGY-WMI-2027-03-05-2027-03-06": {
-   "title": "Varsavia: storia e modernità",
-   "text": "Da Bergamo venerdì 5 marzo alle 19:00 per un weekend senza ferie e si torna a casa sabato 6 marzo alle 21:25. Si hanno 9 ore nette da godersi. Il volo costa 49,63 euro."
-  },
-  "TSF-TIA-2027-03-19-2027-03-21": {
-   "title": "Albania: fuga veloce",
-   "text": "Da Treviso venerdì 19 marzo alle 18:50 per un weekend senza ferie e si torna a casa domenica 21 marzo alle 18:15. Si hanno 21 ore nette da godersi. Il volo costa 46,00 euro."
-  },
-  "VRN-TIA-2027-03-20-2027-03-21": {
-   "title": "Albania: cultura e tradizione",
-   "text": "Da Verona sabato 20 marzo alle 13:45 per un weekend senza ferie e si torna a casa domenica 21 marzo alle 14:25. Si hanno 8 ore nette da godersi. Il volo costa 46,00 euro."
-  },
   "BGY-KTW-2027-03-26-2027-03-28": {
    "title": "Polonia: storia e cultura",
    "text": "Da Bergamo venerdì 26 marzo alle 15:25 per un ponte con 1 giorno di ferie per le Vacanze di Pasqua (scuole) e si torna a casa domenica 28 marzo alle 23:50. Si hanno 30 ore nette da godersi. Il volo costa 48,86 euro."
@@ -625,6 +585,50 @@
   "BGY-POZ-2027-03-26-2027-03-28": {
    "title": "Polonia: storia e cultura",
    "text": "Da Bergamo venerdì 26 marzo alle 15:10 per un ponte con 1 giorno di ferie per le Vacanze di Pasqua (scuole) e si torna a casa domenica 28 marzo alle 21:10. Si hanno 27 ore nette da godersi. Il volo costa 49,06 euro."
+  },
+  "BGY-NRN-2027-02-20-2027-02-21": {
+   "title": "Birra e cultura a Düsseldorf",
+   "text": "Düsseldorf, Germania. Si parte da Bergamo sabato 20 febbraio alle 10:15 e si torna a casa domenica 21 febbraio alle 21:05. 19 ore nette da godersi. 48,43 euro"
+  },
+  "BGY-TPS-2027-02-20-2027-02-21": {
+   "title": "Sole e mare a Trapani",
+   "text": "Trapani, Italia. Da Bergamo sabato 20 febbraio alle 09:00 si arriva a Trapani e si torna a casa domenica 21 febbraio alle 21:55. 21 ore nette da godersi. 48,98 euro"
+  },
+  "BGY-DUB-2027-02-26-2027-02-27": {
+   "title": "Pub e cavalli a Dublino",
+   "text": "Dublino, Irlanda. Si parte da Bergamo venerdì 26 febbraio alle 22:20 e si torna a casa sabato 27 febbraio alle 22:30. 9 ore nette da godersi. 45,98 euro"
+  },
+  "BGY-CAG-2027-03-06-2027-03-07": {
+   "title": "Spiagge e storia a Cagliari",
+   "text": "Cagliari, Italia. Da Bergamo sabato 6 marzo alle 06:05 si arriva a Cagliari e si torna a casa domenica 7 marzo alle 10:30. 13 ore nette da godersi. 44,07 euro"
+  },
+  "BGY-WRO-2027-03-06-2027-03-07": {
+   "title": "Castelli e birra a Breslavia",
+   "text": "Breslavia, Polonia. Si parte da Bergamo sabato 6 marzo alle 08:35 e si torna a casa domenica 7 marzo alle 13:05. 12 ore nette da godersi. 45,98 euro"
+  },
+  "VRN-TIA-2027-03-12-2027-03-14": {
+   "title": "Montagne e storia a Tirana",
+   "text": "Tirana, Albania. Da Verona venerdì 12 marzo alle 22:05 si arriva a Tirana e si torna a casa domenica 14 marzo alle 18:35. 21 ore nette da godersi. 43,49 euro"
+  },
+  "BGY-CRA-2027-03-12-2027-03-13": {
+   "title": "Vita notturna a Craiova",
+   "text": "Craiova, Romania. Si parte da Bergamo venerdì 12 marzo alle 21:00 e si torna a casa sabato 13 marzo alle 22:05. 11 ore nette da godersi. 47,00 euro"
+  },
+  "BGY-CAG-2027-03-13-2027-03-14": {
+   "title": "Splendore medioevale a Cagliari",
+   "text": "Cagliari, Italia. Da Bergamo sabato 13 marzo alle 06:05 si arriva a Cagliari e si torna a casa domenica 14 marzo alle 10:30. 13 ore nette da godersi. 49,90 euro"
+  },
+  "BGY-CRA-2027-03-19-2027-03-20": {
+   "title": "Cultura e buon cibo a Craiova",
+   "text": "Craiova, Romania. Si parte da Bergamo venerdì 19 marzo alle 21:00 e si torna a casa sabato 20 marzo alle 22:05. 11 ore nette da godersi. 36,00 euro"
+  },
+  "BGY-TIA-2027-03-25-2027-03-27": {
+   "title": "Vacanze di Pasqua a Tirana",
+   "text": "Tirana, Albania. Si parte da Bergamo giovedì 25 marzo alle 13:00 e si torna a casa sabato 27 marzo alle 20:55. Ponte con 2 giorni di ferie per le Vacanze di Pasqua. 29 ore nette da godersi. 46,00 euro"
+  },
+  "BGY-TIA-2027-03-25-2027-03-28": {
+   "title": "Pasqua in Albania",
+   "text": "Tirana, Albania. Da Bergamo giovedì 25 marzo alle 13:00 si arriva a Tirana e si torna a casa domenica 28 marzo alle 15:10. Ponte con 2 giorni di ferie per le Vacanze di Pasqua. 38 ore nette da godersi. 46,00 euro"
   }
  },
  "model": "Cloudflare Workers AI"
